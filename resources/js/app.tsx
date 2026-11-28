@@ -6,6 +6,7 @@ import '@fontsource/instrument-serif/latin-400.css';
 import '@fontsource/instrument-serif/latin-400-italic.css';
 import '@fontsource-variable/noto-sans-arabic';
 import '../css/app.css';
+import '../css/scroll-motion.css';
 import {Auth,Join,PublicSite} from './public';
 import {Preferences} from './ui';
 import type {Props} from './types';

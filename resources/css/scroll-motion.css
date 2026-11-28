@@ -1,0 +1,84 @@
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .hero-photo > img {
+            animation: cafe-parallax linear both;
+            animation-timeline: scroll(root block);
+            animation-range: 0px 620px;
+        }
+
+        .hero-photo .card-underlay {
+            animation: card-separate linear both;
+            animation-timeline: scroll(root block);
+            animation-range: 0px 480px;
+        }
+
+        .hero-photo .hero-card {
+            animation: card-drift linear both;
+            animation-timeline: scroll(root block);
+            animation-range: 0px 480px;
+        }
+
+        .collection {
+            view-timeline: --collection block;
+        }
+
+        .collection .section-heading,
+        .collection .sample {
+            animation: paper-reveal both;
+            animation-timing-function: cubic-bezier(.22, 1, .36, 1);
+            animation-timeline: --collection;
+            animation-range: entry 0% entry 75%;
+        }
+
+        .collection .sample {
+            animation-range: entry 14% entry 88%;
+        }
+
+        .collection .sample:nth-child(3n + 2) {
+            animation-range: entry 22% entry 94%;
+        }
+
+        .collection .sample:nth-child(3n) {
+            animation-range: entry 30% entry 100%;
+        }
+
+        .walkthrough {
+            view-timeline: --walkthrough block;
+        }
+
+        .walkthrough .walk-grid > * {
+            animation: paper-reveal cubic-bezier(.22, 1, .36, 1) both;
+            animation-timeline: --walkthrough;
+            animation-range: entry 0% entry 80%;
+        }
+
+        .walkthrough .walk-grid > .walk-slide {
+            animation-range: entry 20% entry 100%;
+        }
+
+        .collection .sample:focus-visible,
+        .walkthrough .walk-grid > :focus-within {
+            animation: none;
+        }
+    }
+}
+
+@keyframes cafe-parallax {
+    from { transform: scale(1); }
+    to { transform: translateY(5%) scale(1.17); }
+}
+
+@keyframes card-separate {
+    from { transform: rotate(3deg); }
+    to { transform: translate(7%, 9%) rotate(11deg); }
+}
+
+@keyframes card-drift {
+    from { translate: 0 0; }
+    to { translate: -3% -12%; }
+}
+
+@keyframes paper-reveal {
+    from { translate: 0 22px; opacity: .55; }
+    to { translate: 0 0; opacity: 1; }
+}

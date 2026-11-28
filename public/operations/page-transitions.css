@@ -1,0 +1,44 @@
+/* Same-origin links keep browser navigation, history, and scroll restoration. */
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-group(root) {
+    animation-duration: 380ms;
+}
+
+::view-transition-image-pair(root) {
+    isolation: isolate;
+}
+
+::view-transition-old(root) {
+    animation: tenth-page-leave 240ms ease-out both;
+    mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+    animation: tenth-page-enter 380ms cubic-bezier(.22, 1, .36, 1) both;
+    mix-blend-mode: normal;
+    z-index: 1;
+}
+
+@keyframes tenth-page-leave {
+    to { transform: translateY(-5px) scale(.992); opacity: .88; }
+}
+
+@keyframes tenth-page-enter {
+    from { transform: translateY(12px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    @view-transition {
+        navigation: none;
+    }
+
+    ::view-transition-group(root),
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+        animation: none;
+    }
+}
