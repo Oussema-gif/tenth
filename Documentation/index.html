@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Tenth · Buyer handbook</title>
+<style>
+:root{color-scheme:light dark;--paper:#f7f5ed;--ink:#192f25;--muted:#57685d;--rule:#c9cebe;--green:#173a2e;--sage:#d7e8b1;--surface:#fffdf7;--link:#2f6444}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif}a{color:var(--link);text-underline-offset:.17em}a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #b85c42;outline-offset:3px}
+header{background:var(--green);color:#fffdf1;border-bottom:4px solid var(--sage)}.head{max-width:1190px;margin:auto;padding:17px 34px;display:flex;align-items:center;gap:14px}.logo{color:#fffdf1;font:700 29px Georgia,serif;text-decoration:none;letter-spacing:-2px}.tag{font-size:13px;color:var(--sage);border-inline-start:1px solid #7b9178;padding-inline-start:14px}.frame{display:grid;grid-template-columns:255px minmax(0,740px);max-width:1160px;gap:clamp(30px,6vw,94px);margin:0 auto;padding:0 32px 80px}aside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:35px 12px 30px 0}label,.eyebrow,summary{font:650 11px/1.4 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase}input{display:block;margin-top:8px;width:100%;padding:11px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);font:inherit;border-radius:4px}nav{margin-top:22px}details{border-top:1px solid var(--rule);padding:12px 0}summary{cursor:pointer;color:var(--muted);padding:2px 0 6px}nav a{display:block;font-size:14px;text-decoration:none;padding:4px 8px;border-inline-start:2px solid transparent}nav a:hover,nav a[aria-current]{color:var(--ink);border-color:#90a674;background:var(--surface)}article{padding-top:54px;scroll-margin:16px}article+article{border-top:1px solid var(--rule);margin-top:45px}h1,h2,h3{line-height:1.15;text-wrap:balance}h1{font:normal clamp(38px,6vw,66px)/1.03 Georgia,serif;letter-spacing:-.045em;margin:12px 0 34px}h2{font:normal 30px/1.2 Georgia,serif;margin:35px 0 10px}h3{font-size:20px}.eyebrow{color:var(--muted)}pre{background:#173a2e;color:#f7f5ed;padding:18px;overflow:auto;border-radius:5px;font:14px/1.55 monospace}code{overflow-wrap:anywhere;font-size:.92em}li{margin:8px 0}img{max-width:100%;height:auto;border:1px solid var(--rule)}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}table{display:block;overflow-x:auto;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid var(--rule)}[hidden]{display:none!important}.skip{position:absolute;inset-inline-start:10px;top:-100px;background:var(--surface);padding:8px}.skip:focus{top:10px}
+@media(prefers-color-scheme:dark){:root{--paper:#19221c;--surface:#223127;--ink:#edf0de;--muted:#bdc5b4;--rule:#405143;--link:#c3dea4}}
+@media(max-width:760px){.frame{display:block;padding:0 20px 60px}.head{padding:14px 20px}aside{position:static;max-height:unset;padding:19px 0 4px}nav{max-height:180px;overflow:auto;border-bottom:1px solid var(--rule)}details{padding:5px 0}article{padding-top:26px}h1{margin-bottom:20px}pre{font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{aside,header,.skip{display:none}.frame{display:block}article[hidden]{display:block!important}article{break-before:page}pre{white-space:pre-wrap}}
+</style></head>
+<body><a class="skip" href="#reading">Skip to guide</a><header><div class="head"><a class="logo" href="#installation">Tenth.</a><span class="tag">Buyer handbook</span></div></header>
+<div class="frame"><aside><label for="search">Find a guide</label><input id="search" type="search" placeholder="Search the handbook" autocomplete="off"><p id="nomatch" hidden role="status">No matching guides.</p><nav aria-label="Handbook"><details open><summary>Start here</summary><a href="#installation">Install Tenth</a><a href="#cpanel">cPanel deployment</a><a href="#configuration">Configuration</a></details>
+<details open><summary>Using Tenth</summary><a href="#business_guide">Run a merchant workspace</a><a href="#staff_guide">Work at the counter</a><a href="#user_guide">Use your loyalty wallet</a><a href="#admin_guide">Operate the platform</a></details>
+<details open><summary>Operations</summary><a href="#deployment">Web server, scheduler and workers</a><a href="#backup_restore">Back up and restore</a><a href="#upgrade">Upgrade an existing installation</a><a href="#troubleshooting">Troubleshooting</a></details>
+<details open><summary>Technical reference</summary><a href="#routes">Route and permission design</a><a href="#third_party_notices">Third-party notices</a><a href="#product_license">Product licensing</a></details></nav></aside><main id="reading" tabindex="-1"><article id="installation"><div class="eyebrow">Start here</div><h1 id="installation-install-tenth">Install Tenth</h1>
+<p>Tenth runs on a PHP web host and a database you control. Use the
+install archive for a host without Composer. Use the source archive to
+maintain the code and rebuild it on a development machine. <strong>Read
+the known limitations and test report before entrusting customer data to
+this build.</strong></p>
+<h2 id="installation-check-your-host">Check your host</h2>
+<p>Use a supported PHP 8.3 or later release compatible with the
+lockfile, with PDO MySQL, ctype, curl, DOM, fileinfo, filter, hash,
+mbstring, OpenSSL, PCRE, PDO, session, tokenizer and XML. Use InnoDB and
+utf8mb4. Target MySQL 8 or compatible MariaDB. Consult the archive test
+report for the actual versions exercised. SQLite is useful for local
+development. The web setup flow requires MySQL or MariaDB. Obtain HTTPS,
+cron access, a private application directory and a dedicated empty
+database. <a href="https://laravel.com/docs/13.x/deployment">Framework
+requirements</a></p>
+<h2 id="installation-install-from-the-web-wizard">Install from the web
+wizard</h2>
+<ol type="1">
+<li>Compare the ZIP hash to the adjacent .sha256 file using
+<code>sha256sum -c Tenth-…zip.sha256</code> in the download directory.
+Extract the package into private storage. Point the website's document
+root to <strong>Application/public</strong>. If you use cPanel, read its
+guide first.</li>
+<li>The install archive includes the PHP vendor tree and the production
+frontend build. With the source archive, change into Application and run
+<code>composer install --no-dev --prefer-dist --optimize-autoloader</code>.
+Run <code>composer check-platform-reqs --no-dev</code> if Composer is
+installed on the host.</li>
+<li>Allow the application process to write storage/, bootstrap/cache/
+and, temporarily during setup, the application root for creating .env.
+Keep public users away from private directories. Do not make them
+world-writable.</li>
+<li>From the Application directory, run
+<code>php tools/enable-installer.php</code> in the hosting account's
+private terminal. It prints a setup key valid for 30 minutes. Keep the
+terminal private. On a new installation leave .env absent until the
+wizard completes.</li>
+<li>Open <strong>/install/</strong> over HTTPS. Review System
+requirements. Enter the setup key, real public URL, database host, port,
+name and dedicated credentials. Supply your operator name, email and a
+new 12–72-byte password. Test connection. Password inputs clear after
+each response. Re-enter them before choosing Install Tenth.</li>
+<li>Complete setup and log in at /login with the new operator account.
+Verify /install/ now returns a closed response. Restrict write access to
+the application root again while retaining necessary framework
+permissions.</li>
+<li>Configure SMTP, scheduler and queue processing, then create a
+merchant, publish a program, enroll a customer, award a stamp and verify
+the result. Demo mode must be explicitly enabled on a separate test
+deployment.</li>
+</ol>
+<h2 id="installation-manual-installation">Manual installation</h2>
+<p>For an empty database, install dependencies and compiled assets as
+above. Copy .env.example to .env in the application root, set the actual
+database connection, production environment, HTTPS URL, secure session
+cookie and mail settings. Then run these commands from that
+directory.</p>
+<pre class="sh"><code>php artisan key:generate --force
+php artisan migrate --force
+php artisan tenth:create-operator
+php artisan config:cache</code></pre>
+<p>The operator command asks for a new name, unused email and password
+in a private terminal. The application key is generated <strong>only for
+a fresh installation</strong>. An existing .env closes the install
+wizard. Verify /up responds and sign in to the platform area. If you
+modify frontend source on a development machine, use the Node version
+declared in package.json, run <code>npm ci</code> and
+<code>npm run build</code>, then deploy the complete public/build
+tree.</p>
+<h2 id="installation-recover-an-interrupted-setup">Recover an
+interrupted setup</h2>
+<p>If the installer failed after creating .env, keep that file and key.
+Inspect framework and server logs privately, make a backup of the partly
+migrated database and correct configuration or permissions. Run
+<code>php artisan config:clear</code> and
+<code>php artisan migrate:status</code>. If a database migration only
+partly applied (possible on MySQL DDL), inspect the affected migration
+and schema before retrying. For an isolated first install with no real
+records, a <strong>new</strong> empty database is a safer recovery
+target. Retain the original until the operator confirms recovery.</p>
+<p>After resolving the cause, run
+<code>php artisan migrate --force</code> and, if the first operator was
+never created, <code>php artisan tenth:create-operator</code>. Validate
+login and the health endpoint. An existing administrator email will be
+rejected by the command. Use password recovery for an existing operator.
+Never expose installer keys, database dumps or your .env file in a
+support ticket.</p>
+</article>
+<article id="cpanel"><div class="eyebrow">Start here</div><h1 id="cpanel-cpanel-deployment">cPanel deployment</h1>
+<h2 id="cpanel-point-the-domain-at-public">Point the domain at
+public/</h2>
+<ol type="1">
+<li>In MultiPHP Manager, select a PHP version accepted by the package.
+In the extension selector, enable the extensions listed in Installation.
+Confirm the PHP CLI used by cron has the same extensions and
+version.</li>
+<li>Use MySQL Database Wizard to create an empty database and dedicated
+user. Assign that user privileges on this one database, including the
+privileges required to create and alter tables, indexes and foreign
+keys. Save the full cPanel-prefixed names.</li>
+<li>Enable a valid HTTPS certificate for the domain. Extract the package
+<strong>outside public_html</strong>, for example into
+/home/account/tenth/. Set the domain document root to
+/home/account/tenth/Application/public in Domains. Only public/ should
+be web-accessible.</li>
+<li>Follow the installation guide. Set the deployment account and PHP
+process as owners or group members with write access to storage/ and
+bootstrap/cache/. Keep .env readable only by the account and the
+application process. Follow the wizard's access requirements during
+setup.</li>
+<li>Use Cron Jobs to schedule the exact CLI binary and application path.
+Visit the actual HTTPS domain and test login, a static asset and a
+customer enrollment before permitting live transactions. <a
+href="https://docs.cpanel.net/cpanel/domains/domains/">cPanel
+Domains</a></li>
+</ol>
+<h2 id="cpanel-when-the-main-domain-has-a-fixed-document-root">When the
+main domain has a fixed document root</h2>
+<p>Prefer an addon domain or subdomain whose document root the host can
+set to Application/public. On a restricted main domain, keep the entire
+Application/ private. Copy only the <strong>contents of
+Application/public/</strong>, including .htaccess, to public_html.
+Replace the copied index.php with a small launcher. Set the absolute
+path to the private checkout.</p>
+<pre class="php"><code>&lt;?php
+require &#39;/home/account/tenth/Application/public/index.php&#39;;</code></pre>
+<p>For public_html/install/index.php, use the same arrangement with the
+private installer target. Keep any installer assets in the corresponding
+public directory.</p>
+<pre class="php"><code>&lt;?php
+require &#39;/home/account/tenth/Application/public/install/index.php&#39;;</code></pre>
+<p>The included entry points use their own source directory to locate
+the private application. Copy new public assets when upgrading and
+retain the launchers. A release that adds a public entry point requires
+reviewing this arrangement. Ask the host to provide a suitable document
+root if its open_basedir policy blocks private includes. Verify that
+/.env, /composer.json and /storage/logs/laravel.log do not serve their
+contents. No cPanel account was available for an end-to-end hosting
+test.</p>
+</article>
+<article id="configuration"><div class="eyebrow">Start here</div><h1 id="configuration-configuration">Configuration</h1>
+<p>Use .env beside artisan for site-specific values. Make a private
+backup of this file. Replace the example domain, database identifiers
+and mail settings with values from your own providers. The package ships
+compiled web assets. Node and an external font service are unnecessary
+at runtime.</p>
+<pre class="dotenv"><code>APP_ENV=production
+APP_DEBUG=false
+APP_URL=https://loyalty.example.com
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=tenth
+DB_USERNAME=tenth_app
+SESSION_DRIVER=database
+SESSION_SECURE_COOKIE=true
+SESSION_ENCRYPT=true
+CACHE_STORE=database
+QUEUE_CONNECTION=database
+MAIL_MAILER=log
+TENTH_DEMO=false</code></pre>
+<p>Set DB_PASSWORD privately. The installer or key:generate creates
+APP_KEY once. Preserve it through upgrades and restores. Do not paste
+production configuration, keys, QR tokens or raw logs into support
+requests. Match the domain and HTTPS scheme to the actual public entry
+point. Explicitly configure trusted reverse proxies to match your own
+network if TLS terminates upstream.</p>
+<p>During staging use log mail or a private mail catcher. For production
+supply MAIL_MAILER=smtp, MAIL_HOST, MAIL_PORT, MAIL_SCHEME,
+MAIL_USERNAME, MAIL_PASSWORD, MAIL_FROM_ADDRESS and MAIL_FROM_NAME as
+appropriate to the provider. Verify actual receipt and link domains for
+a password reset before inviting customers. Mail logs can contain
+personal data and reset links. Restrict and rotate them.</p>
+<p>After changing environment settings run
+<code>php artisan config:clear</code> followed by
+<code>php artisan config:cache</code> from the application directory.
+Restart persistent queue workers using
+<code>php artisan queue:restart</code>. Keep demo mode on a separate
+hostname and database.</p>
+</article>
+<article id="business_guide"><div class="eyebrow">Using Tenth</div><h1 id="business_guide-run-a-merchant-workspace">Run a merchant
+workspace</h1>
+<h2 id="business_guide-launch-your-first-card">Launch your first
+card</h2>
+<p>Register as a business owner and enter the business name. The account
+starts with a main location. In Settings, review the business profile.
+In Branches, set the name, address, contact details and hours for the
+counter where staff will honor rewards.</p>
+<p>Open Programs, choose New program and pick stamps or points. Name the
+program, set the target and describe the item or service customers earn.
+Select a template and inspect the card preview at an incomplete and
+complete balance. Configure earning limits, participating branches,
+validity and reward expiration to match what staff can deliver. Save a
+draft while preparing the design. Activate the program when ready to
+accept customers.</p>
+<p>Open the published program and print its enrollment QR. Test it with
+a separate customer account before putting it on the counter. A new
+membership begins at zero. Existing members retain their enrolled target
+and reward description when you edit the program. Operational rules can
+change for existing cards. A program with enrollments keeps its original
+type.</p>
+<h2 id="business_guide-operate-the-business">Operate the business</h2>
+<p>Use Team to invite a staff member to a branch. Use a staff account to
+test award and redemption at the counter. Keep owner credentials
+private. In Customers, search the tenant directory, open a membership
+and examine its balance. Use Activity to inspect transactions.
+Authorized corrections need a reason and create another ledger entry.
+Keep exports in a private location and delete them when the business
+purpose ends.</p>
+<p>In Rewards, filter by state to investigate an issued, spent, expired
+or voided reward. Check the membership and transaction history before
+correcting a disputed award. Preventing future enrollments or
+deactivating a branch preserves the underlying ledger.</p>
+<h2 id="business_guide-read-your-analytics">Read your analytics</h2>
+<p>Overview and Analytics use the selected date window. Total customers
+counts distinct enrolled people in applicable programs. New customers
+first enrolled during the period. Active customers had at least one
+stamp or points award in the period. A visit is an award transaction,
+and a returning customer had at least two such transactions. The
+returning rate divides returning by active customers.</p>
+<p>Stamps and points sum the respective earning events. Issuance and
+redemption counts use event timestamps. Redemption rate measures the
+share of rewards issued in the selected period and redeemed by its end.
+A zero denominator displays zero. Branch and program performance rank
+award transactions. These measures describe loyalty activity, with no
+revenue attribution implied.</p>
+</article>
+<article id="staff_guide"><div class="eyebrow">Using Tenth</div><h1 id="staff_guide-work-at-the-counter">Work at the counter</h1>
+<p>Accept the invitation sent by your business, set a password and sign
+in. The Scanner workspace lets you work at branches your account is
+assigned to. Use the HTTPS site and allow camera access only for the
+shift.</p>
+<h2 id="staff_guide-award-a-visit">Award a visit</h2>
+<ol type="1">
+<li>Choose Award credit. Ask the customer to open their wallet, select
+the appropriate business card and show their personal identification
+QR.</li>
+<li>Scan that card or enter its displayed code manually. Check the
+customer name and program with the customer. The public enrollment
+poster is for joining a program.</li>
+<li>Select the authorized branch. For a stamp program, enter the number
+of stamps earned. For points, follow the program's fixed-amount or
+purchase-based rule. Enter purchase amounts as the minor currency units
+shown on the form where requested.</li>
+<li>Review the membership, branch and amount. Confirm once and wait for
+the result. Check the new balance. A completed cycle issues the
+configured reward, and any remaining progress carries forward.</li>
+<li>If the response was interrupted, check transaction history before
+starting a new operation. A missing network connection prevents
+issuance.</li>
+</ol>
+<h2 id="staff_guide-redeem-a-reward">Redeem a reward</h2>
+<p>Choose Redeem reward. Ask the customer to open an available reward
+and display its current redemption QR. Scan or enter the token, select
+the branch, review and confirm. Hand over the item or service after the
+server confirms redemption. A newer token invalidates older codes for
+that reward. An expired or already-used code needs checking in the live
+wallet.</p>
+<p>Use manual entry if camera permission is denied or the device has no
+working camera. If the account lacks a branch assignment, a program has
+ended or a transaction exceeds its rules, ask an owner or manager to
+review the setup. Sign out at the end of the shift.</p>
+</article>
+<article id="user_guide"><div class="eyebrow">Using Tenth</div><h1 id="user_guide-use-your-loyalty-wallet">Use your loyalty wallet</h1>
+<p>Scan the enrollment QR displayed by a participating business. Review
+its card and the reward description. Create a customer account or sign
+in and choose Join program. The card appears in My wallet. Joining gives
+you a card with zero progress.</p>
+<p>Open the card whenever you visit. Choose its QR option and let an
+authorized employee scan the code. The employee confirms your purchase
+and your balance updates on the server. Each card has its own program
+and business. The Activity view records your visits and reward
+events.</p>
+<p>When a reward appears under Available rewards, wait until you are at
+the counter to show its QR. The token expires quickly and can be
+redeemed once. If the timer runs out, reopen the reward to obtain
+another valid code. A screenshot is an unreliable substitute for the
+live reward. Make sure the employee confirms redemption before
+leaving.</p>
+<p>Use the browser's Add to Home Screen or install option where
+available. The wallet works in a regular browser too. Earning and
+redeeming require an internet connection. On a borrowed device, sign out
+before returning it.</p>
+<p>In Account you can edit your name and notification choices, change
+your password and access personal data controls. Account closure
+requires your current password and confirmation. The application
+anonymizes your identity while retaining operational transaction
+records. Use the service's contact information for retention questions,
+access disputes or an incorrect reward.</p>
+</article>
+<article id="admin_guide"><div class="eyebrow">Using Tenth</div><h1 id="admin_guide-operate-the-platform">Operate the platform</h1>
+<p>Sign in with the operator account created by the installer or manual
+CLI. Open /admin. The Overview counts businesses, users, programs and
+recorded redemptions in the operator's environment. Opening
+administration and making configuration changes creates audit events.
+The demonstration operator has a restricted view.</p>
+<h2 id="admin_guide-configure-the-service">Configure the service</h2>
+<p>In Settings, enter the platform name, support contact, footer text,
+default locale and currency. Review the service's privacy and contact
+copy against your actual business practices before inviting merchants.
+Set whether plans are enforced. Maintenance mode affects merchant and
+customer access, so choose a window and keep an operator session
+available. Set SMTP privately in the hosting environment and test a
+recovery message.</p>
+<h2 id="admin_guide-plans-limits-and-payments">Plans, limits and
+payments</h2>
+<p>Open Plans to edit customer, branch and program limits, trial length
+and monthly or annual pricing. Enter prices in integer minor currency
+units. Check the permitted unlimited setting in the form before saving.
+Open a business to compare its actual usage with its assigned plan. Set
+the plan, billing interval, state and renewal date after confirming the
+business's agreement. A grace period affects access and should match the
+operator's published terms.</p>
+<p>Use the payment form to record money received through your separate
+collection process. Enter the amount, ISO currency, received date and a
+unique reference. This operation records a payment, without charging a
+card. Do not store payment-card numbers in references. Review
+subscription changes and the audit history when handling a dispute.</p>
+<p>Use the business status control to suspend or reactivate a business.
+Before suspending a live business, identify the correct account and
+explain the impact to its operator. Check the audit trail and confirm
+the resulting access state. An owner manages staff and day-to-day
+rewards without platform access.</p>
+<h2 id="admin_guide-demonstration-and-support">Demonstration and
+support</h2>
+<p>Enable TENTH_DEMO=true only in a dedicated demo deployment with its
+own database and safe mail transport. Open /demo to select a role. A new
+visitor session creates a private collection of fictional businesses and
+ledger history. Use another browser context for an independent
+demonstration. The scheduler runs a daily prune of older demo groups.
+Administrators can run
+<code>php artisan tenth:prune-demo --hours=24</code> on the demo
+deployment. Retain the default TENTH_DEMO=false for production.</p>
+<p>Check the buyer handbook's troubleshooting and backup guides before
+upgrades or support sessions. For a lost operator password use the
+recovery email. An authorized host operator can create an additional
+operator with the private CLI if recovery email is unavailable.</p>
+</article>
+<article id="deployment"><div class="eyebrow">Operations</div><h1 id="deployment-web-server-scheduler-and-workers">Web server,
+scheduler and workers</h1>
+<p>Provision HTTPS, an empty dedicated InnoDB database, PHP-FPM or the
+host's supported PHP handler, writable framework directories and storage
+for backups. This package targets a domain root. The built assets assume
+paths such as /build/. Initial planning allowances of 256 MB PHP memory
+and 500 MB free disk are estimates. Size persistent database, logs,
+media and separate backups against actual usage. A clean archive smoke
+test covers only the environment listed in the test report.</p>
+<p>Use the adjacent Apache or Nginx example after replacing the example
+domain, paths, certificate files and PHP socket. Never expose the
+directory containing artisan, composer.json or .env as the document
+root. Run the server's configuration check
+(<code>apachectl configtest</code> or <code>nginx -t</code>) before
+reloading it. Follow the separate cPanel guide for a fixed document
+root. <a href="https://laravel.com/docs/13.x/deployment">Laravel
+deployment guide</a></p>
+<h2 id="deployment-scheduled-work">Scheduled work</h2>
+<p>Add the following crontab entry with your host's PHP path and
+absolute application path. Store its log outside public/. Review
+<code>php artisan schedule:list</code> for the jobs actually present in
+this release.</p>
+<pre class="cron"><code>* * * * * cd /srv/tenth/Application &amp;&amp; /usr/bin/php artisan schedule:run &gt;&gt; storage/logs/scheduler.log 2&gt;&amp;1</code></pre>
+<p>Use a supervised
+<code>php artisan queue:work database --sleep=3 --tries=3 --timeout=60</code>
+process for queued tasks on a VPS. The worker timeout must be less than
+the database queue retry_after interval. An alternative for shared hosts
+allowing minute cron is a bounded worker with a lock such as the example
+below. Configure log rotation.</p>
+<pre class="cron"><code>* * * * * cd /srv/tenth/Application &amp;&amp; flock -n storage/framework/queue-worker.lock /usr/bin/php artisan queue:work database --stop-when-empty --max-time=45 --timeout=30 --tries=3 &gt;&gt; storage/logs/queue.log 2&gt;&amp;1</code></pre>
+<p>Check <code>php artisan queue:failed</code> when mail or deferred
+work is delayed. Inspect the failure and fix its cause before retrying
+an individual job. PHP's development server serves local validation
+only. The package does not require Redis, Docker or a persistent Node
+process. <a href="https://laravel.com/docs/13.x/queues">Laravel
+queues</a></p>
+</article>
+<article id="backup_restore"><div class="eyebrow">Operations</div><h1 id="backup_restore-back-up-and-restore">Back up and restore</h1>
+<p>Back up the production database, .env (including APP_KEY), private
+uploaded files in storage/app and the exact application release. Store
+encrypted backups outside the website and limit access. Record backup
+time, application version, database version and SHA-256. Keep a separate
+protected copy. Restore tests should use a private hostname and isolated
+database with mail disabled.</p>
+<h2 id="backup_restore-take-a-consistent-snapshot">Take a consistent
+snapshot</h2>
+<ol type="1">
+<li>Schedule a short maintenance window. Suspend the scheduler and the
+worker supervisor. Allow active jobs and database writes to finish, then
+enter maintenance mode using <code>php artisan down</code>.</li>
+<li>Use your host's database backup tool or the appropriate dump utility
+for its engine. For MySQL using a protected client option file, an
+example is
+<code>mysqldump --defaults-extra-file=/secure/tenth-client.cnf --single-transaction --quick --no-tablespaces tenth &gt; /secure/backup/tenth.sql</code>.
+For MariaDB use the corresponding mariadb-dump command. Use a private
+destination with restrictive permissions. Avoid passwords in command
+history.</li>
+<li>Snapshot the files and .env while application writes are stopped.
+Retain installer completion state outside runtime caches. Run
+<code>php artisan up</code>, resume workers and scheduling, then confirm
+normal traffic.</li>
+<li>Verify that the dump is readable, protected at rest and
+checksum-matches after transfer.</li>
+</ol>
+<h2 id="backup_restore-restore-into-a-new-database-and-path">Restore
+into a new database and path</h2>
+<ol type="1">
+<li>Disable outbound mail, scheduler and workers on the restore host.
+Extract a matching release and restore storage/app, installer completion
+state and the backed-up encryption key. Set the staging hostname and
+credentials for an <strong>empty</strong> restore database.</li>
+<li>Import the dump using the host's SQL import function or
+<code>mysql --defaults-extra-file=/secure/restore-client.cnf tenth_restore &lt; /secure/backup/tenth.sql</code>.
+Do not import over the only live database.</li>
+<li>Verify database versions with
+<code>php artisan migrate:status</code>. Review row counts, business
+boundaries, member balances and reward states. Confirm the customer
+wallet and merchant history against a known sample. Invalidate sessions
+if a secret exposure prompted the restore.</li>
+<li>Check assets, authenticated access and scheduled work before
+switching traffic. Keep the previous database and environment available
+until sign-off. If transactions occurred after the backup point,
+reconcile them with the operator before reopening redemptions.</li>
+</ol>
+</article>
+<article id="upgrade"><div class="eyebrow">Operations</div><h1 id="upgrade-upgrade-an-existing-installation">Upgrade an existing
+installation</h1>
+<p>Read the release notes and specific migration requirements before
+choosing a maintenance window. Keep your current source tree, assets,
+database and encryption key recoverable. Release packages may be
+checkpoints with known limitations. Run the upgrade on a restored
+staging copy first.</p>
+<ol type="1">
+<li>Record the installed version and commit, <code>php -v</code>,
+database version and <code>php artisan migrate:status</code>. Test a
+fresh backup by restoring it.</li>
+<li>Put the live app into maintenance mode, pause scheduler and workers,
+and let in-flight writes finish. Extract the new release in a separate
+private directory. Copy the current .env, private application data and
+installer completion state into the new deployment.</li>
+<li>If using a source archive, run
+<code>composer install --no-dev --prefer-dist --optimize-autoloader</code>
+against the release lockfile. The installation-ready archive includes
+its PHP dependencies and built assets. Verify the web and CLI PHP
+version and extensions.</li>
+<li>Run <code>php artisan config:clear</code>,
+<code>php artisan migrate --force</code> and
+<code>php artisan config:cache</code> against the intended database.
+Never regenerate APP_KEY during an upgrade.</li>
+<li>Switch the document root or release symlink to the new public/.
+Check login, a program's enrollment URL, a member's balance, a sample
+reward history and the scheduled task list. Resume workers, scheduler
+and public traffic.</li>
+<li>If migrations or verification fail, keep writes paused. Restore the
+previous release <strong>and the matching database snapshot</strong>
+before resuming. Do not assume a previous code version understands a
+newer schema. If live writes already occurred, preserve that database
+and reconcile them before restoring.</li>
+</ol>
+</article>
+<article id="troubleshooting"><div class="eyebrow">Operations</div><h1 id="troubleshooting-troubleshooting">Troubleshooting</h1>
+<h2 id="troubleshooting-blank-page-or-server-error">Blank page or server
+error</h2>
+<p>Check the PHP error log, storage/logs and the web server error log.
+Verify that CLI and web PHP have matching extensions,
+vendor/autoload.php exists and storage/ and bootstrap/cache/ are
+writable. Keep APP_DEBUG=false on a public host. A PHP version mismatch
+can surface before Laravel starts.</p>
+<h2 id="troubleshooting-html-loads-with-missing-styles-or-scripts">HTML
+loads with missing styles or scripts</h2>
+<p>Check for public/build/manifest.json and its referenced bundle files.
+Point the domain at public/, clear any stale development public/hot
+marker and transfer the entire compiled build from the same release. A
+localhost Vite URL in source HTML usually means a dev marker was
+uploaded.</p>
+<h2 id="troubleshooting-login-returns-a-session-or-419-error">Login
+returns a session or 419 error</h2>
+<p>Open the canonical HTTPS domain, check APP_URL, session cookie domain
+and secure flag, database session migrations, system time and cookie
+permissions. Clear config cache after changes and open a fresh private
+window. Verify PHP can write the selected session store. Keep Laravel's
+CSRF protection enabled.</p>
+<h2 id="troubleshooting-database-or-migrations-fail">Database or
+migrations fail</h2>
+<p>Check MySQL host, socket or port, extension pdo_mysql, credentials
+and privileges on the dedicated database. Inspect migrate:status. A
+partially applied database requires a backup and a review of its
+migration state before it is reused. Never run migrate:fresh or database
+resets on a live loyalty ledger.</p>
+<h2 id="troubleshooting-the-camera-does-not-open">The camera does not
+open</h2>
+<p>Use the actual HTTPS origin or localhost, allow camera permission in
+browser and device settings and close other apps using the camera.
+Select the manual-code workflow when camera access is unavailable. A
+photographed reward token may already be spent or expired. The member
+can open the live reward and request another eligible token.</p>
+<h2 id="troubleshooting-email-is-missing">Email is missing</h2>
+<p>Check MAIL_MAILER and the provider's SMTP authentication and
+encryption settings. A log driver writes locally. Check the queue worker
+and failed jobs, mail quarantine, and the verified sender identity.
+Redact email addresses and reset tokens from any support attachment.</p>
+<h2 id="troubleshooting-where-do-i-get-help">Where do I get help?</h2>
+<p>Use the support tab or receipt channel supplied by the seller at
+purchase. Include release version, PHP and database versions, browser,
+reproduction steps, expected behavior and redacted error output. Keep
+real customer records, database dumps and credentials out of public
+tickets.</p>
+</article>
+<article id="routes"><div class="eyebrow">Technical reference</div><h1 id="routes-route-and-permission-design">Route and permission
+design</h1>
+<p>This is the implementation target. Consult the generated Laravel
+route list and release checklist for current coverage.</p>
+<ul>
+<li>Public routes cover the home page, feature walkthrough, use cases,
+pricing, FAQ, contact, terms and privacy, registration, login, recovery
+and business enrollment.</li>
+<li>Merchant routes cover overview, onboarding, programs, the card
+designer, customer directory, rewards, transactions, analytics,
+branches, team, settings and subscription.</li>
+<li>Staff routes cover scanner, eligible membership lookup, authorized
+awards, reward verification, redemption and operational history.</li>
+<li>Customer routes cover the wallet, card and QR detail, rewards,
+history, profile and notification preferences.</li>
+<li>Platform routes under /admin cover overview, business subscriptions
+and status, plans, payments, users, branding, audit history and system
+settings.</li>
+<li>/install/ is a standalone setup entry point that can operate before
+a Laravel application key exists.</li>
+</ul>
+<h2 id="routes-permission-matrix">Permission matrix</h2>
+<ul>
+<li>Anonymous visitors can read public pages, authenticate or start
+enrollment. Enrollment alone grants no credit.</li>
+<li>Customers can act on their own memberships and rewards. They cannot
+award credit to themselves.</li>
+<li>Staff can operate a scanner for their active assigned business and
+branch. Managers can supervise permitted branch operations. Neither role
+controls platform settings.</li>
+<li>Owners control programs, business settings, locations, invitations,
+exports and the business's subscription view.</li>
+<li>Platform administrators manage the operator database and commercial
+configuration in an audited area.</li>
+<li>Only the hosting-account operator can arm the installer. Successful
+setup closes the installer.</li>
+</ul>
+</article>
+<article id="third_party_notices"><div class="eyebrow">Technical reference</div><h1 id="third_party_notices-third-party-notices">Third-party
+notices</h1>
+<p>The machine-readable inventory identifies locked package versions,
+scope, source and license. The adjacent upstream-notices.txt contains
+each captured license text and copyright notice with its original
+package and SHA-256. The install archive also retains the original
+Composer package files. Regenerate both with
+<code>python3 tools/release/notices.py</code> after installing the
+lockfiles.</p>
+<p>MIT, ISC and 0BSD components retain their supplied notices and
+disclaimers. BSD-3-Clause components also retain the non-endorsement
+condition. Nette supplies its code under alternative BSD and GPL terms.
+This distribution elects BSD-3-Clause for nette/schema and nette/utils.
+Apache-2.0 components retain license and notice material, including its
+patent terms and requirements to identify modifications. Compound
+expressions and additional attribution in an individual upstream notice
+continue to apply. For example Lucide includes both ISC material and a
+separate attribution for Feather-derived icons.</p>
+<p>DM Sans, Instrument Serif and Noto Sans Arabic are locally served
+Fontsource packages under SIL Open Font License 1.1. The license applies
+to the fonts, including conditions on selling the font alone and
+renaming modified fonts where reserved font names apply. The
+distribution preserves the original font files and notices. Font
+copyright holders are recorded in the upstream texts. No font service
+account is required.</p>
+<p>The Laravel application scaffolding is derived from the MIT-licensed
+laravel/laravel project. The framework notice in upstream-notices.txt
+credits Taylor Otwell. The original repository's README identifies its
+license. The npm tarball for react-remove-scroll-bar 2.3.8 declares MIT
+and omits a full text. The notice generator includes the publisher's
+repository license from tools/release/upstream. <a
+href="https://github.com/laravel/laravel/tree/13.x">Laravel skeleton</a>
+· <a
+href="https://github.com/theKashey/react-remove-scroll-bar/blob/master/LICENSE">Upstream
+scroll-bar license</a></p>
+<p>Tenth's local vector symbol, card treatments and layouts are
+first-party artwork. The café-table photograph in
+public/brand/cafe-table.webp is AI-generated using OpenAI ImageGen
+during development and encoded as WebP. Its inclusion requires checking
+each marketplace’s rules on AI-generated download assets. Captured
+screens and promotional compositions use the running application and
+fictional records. The public-facing marketplace name still requires the
+seller's clearance. Re-run this inventory and review added assets
+whenever the lockfiles, media, icons or fonts change.</p>
+</article>
+<article id="product_license"><div class="eyebrow">Technical reference</div><h1 id="product_license-product-licensing">Product licensing</h1>
+<p>Tenth is a commercial source-code product. Before a public sale the
+seller must establish ownership and rights in original contributions,
+clear the working name and supply the terms applicable to the selected
+sales channel. This development package carries no marketplace approval,
+purchase certificate or offer for sale.</p>
+<p>For a purchase through Codester, the selected Regular or Extended
+License and the marketplace terms govern use of Tenth. Codester provides
+the license certificate with the order. Development, staging and
+production copies of the same project are covered together. The original
+licenses and notices accompanying third-party components continue to
+apply to those components. <a
+href="https://www.codester.com/info/licenses">Codester licenses</a> · <a
+href="https://www.codester.com/info/member_terms">Member terms</a></p>
+<p>Before a direct sale, specify the licensed customer, number of
+deployments, rights to run a paid hosted service, support scope and
+source redistribution terms on the checkout page. A direct sale needs a
+seller-approved license, refund policy and real support contact.
+Trademark clearance, seller identity verification and a final legal
+review remain the seller's responsibility.</p>
+</article></main></div>
+<script>
+const articles=[...document.querySelectorAll('article')],links=[...document.querySelectorAll('nav a')],search=document.getElementById('search')
+function show(){const id=decodeURIComponent(location.hash.slice(1));const target=document.getElementById(id);const active=target?.closest('article')||articles[0];for(const article of articles)article.hidden=article!==active;for(const link of links){if(link.hash==='#'+active.id)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}document.title=active.querySelector('h1').textContent+' · Tenth';if(id&&target!==active&&target!==null)target.scrollIntoView();else if(id&&window.innerWidth<=760)active.scrollIntoView();else window.scrollTo(0,0)}
+search.addEventListener('input',()=>{const query=search.value.toLowerCase().trim();for(const link of links){const chapter=document.getElementById(link.hash.slice(1));link.hidden=!chapter.textContent.toLowerCase().includes(query)}for(const group of document.querySelectorAll('nav details')){group.hidden=[...group.querySelectorAll('a')].every(link=>link.hidden);if(query)group.open=true}document.getElementById('nomatch').hidden=links.some(link=>!link.hidden)})
+window.addEventListener('hashchange',show);show()
+</script></body></html>

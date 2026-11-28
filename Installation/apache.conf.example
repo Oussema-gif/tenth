@@ -1,0 +1,21 @@
+# Install mod_rewrite and mod_ssl and the PHP-FPM integration for this vhost.
+<VirtualHost *:80>
+    ServerName loyalty.example.com
+    Redirect permanent / https://loyalty.example.com/
+</VirtualHost>
+<VirtualHost *:443>
+    ServerName loyalty.example.com
+    DocumentRoot /srv/tenth/Application/public
+    SSLEngine on
+    SSLCertificateFile /etc/letsencrypt/live/loyalty.example.com/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/loyalty.example.com/privkey.pem
+    <Directory /srv/tenth/Application/public>
+        AllowOverride FileInfo Options
+        Options -Indexes +FollowSymLinks
+        Require all granted
+        DirectoryIndex index.php
+    </Directory>
+    <FilesMatch "(?i)^\.">
+        Require all denied
+    </FilesMatch>
+</VirtualHost>

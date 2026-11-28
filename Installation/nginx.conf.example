@@ -1,0 +1,27 @@
+# Put inside nginx's http context. Supply the real domain, PHP socket and certificates.
+server {
+    listen 80;
+    server_name loyalty.example.com;
+    return 301 https://loyalty.example.com$request_uri;
+}
+server {
+    listen 443 ssl;
+    server_name loyalty.example.com;
+    root /srv/tenth/Application/public;
+    index index.php;
+    ssl_certificate /etc/letsencrypt/live/loyalty.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/loyalty.example.com/privkey.pem;
+    add_header X-Content-Type-Options nosniff always;
+    location / { try_files $uri $uri/ /index.php?$query_string; }
+    location = /install { return 301 /install/; }
+    location = /install/ { rewrite ^ /install/index.php last; }
+    location ~ ^/(index|install/index)\.php$ {
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+        fastcgi_param HTTPS on;
+        fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+    }
+    location ~* \.php(?:/|$) { return 404; }
+    location ~ /\.(?!well-known/) { deny all; }
+    location /build/ { try_files $uri =404; }
+}

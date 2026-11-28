@@ -1,0 +1,5027 @@
+[
+  {
+    "ecosystem": "composer",
+    "package": "brick/math",
+    "version": "1.0.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/brick/math.git",
+    "notice_sha256": [
+      "d2625cc652e6ffa9f16827f1dba2d83ac12b050dc8150a38720420dbb810cae3"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "carbonphp/carbon-doctrine-types",
+    "version": "3.2.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/CarbonPHP/carbon-doctrine-types.git",
+    "notice_sha256": [
+      "cf9aa3a6374d6e4a4f0f886c484426200f83f2d05fedc1b66e09a3b74c05e5ea"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "dflydev/dot-access-data",
+    "version": "v3.0.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/dflydev/dflydev-dot-access-data.git",
+    "notice_sha256": [
+      "a51874d3253d042002b8971c778102223ca89048c5b71c46e58f7bb5bc728941"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "doctrine/inflector",
+    "version": "2.1.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/doctrine/inflector.git",
+    "notice_sha256": [
+      "ecd726866355b7a96c6c49f8ac3e9992d7e48da2bff756697b7b98cde5f69bbc"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "doctrine/lexer",
+    "version": "3.0.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/doctrine/lexer.git",
+    "notice_sha256": [
+      "1a3f34d131b4e4af999549ed676a0e842d007427f08785750d45bae82728c772"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "dragonmantank/cron-expression",
+    "version": "v3.6.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/dragonmantank/cron-expression.git",
+    "notice_sha256": [
+      "adbbf6c8829fa66f18592055b0e3abd5da8f721c4d91db0d2251c46f7db1edc5"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "egulias/email-validator",
+    "version": "4.0.5",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/egulias/EmailValidator.git",
+    "notice_sha256": [
+      "2e56ccade3e89c00da1b1bb33f24faaed6704605e339b44f52b8c31ef9f04b82"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "fruitcake/php-cors",
+    "version": "v1.4.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/fruitcake/php-cors.git",
+    "notice_sha256": [
+      "5c584152649d495dcdf6ceb8ec2640cd5bcc63cbe331e540e7250d581beb7ead"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "graham-campbell/result-type",
+    "version": "v1.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/GrahamCampbell/Result-Type.git",
+    "notice_sha256": [
+      "be68811474d347ce1582b5778d31810ef5a5b553a1f5da1956a86d9b39289540"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "guzzlehttp/guzzle",
+    "version": "8.6.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/guzzle/guzzle.git",
+    "notice_sha256": [
+      "1090e16630dfd10d5f79be2fb68c4f2f0b168cc34fae57eca7150f735078332d"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "guzzlehttp/promises",
+    "version": "3.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/guzzle/promises.git",
+    "notice_sha256": [
+      "098313b3908e2a799731aa3816386fe33af0bef21dbe6acc75e7c98958ec89ed"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "guzzlehttp/psr7",
+    "version": "3.6.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/guzzle/psr7.git",
+    "notice_sha256": [
+      "709437fdecfeb9f22f71d0c144eb4d11938b99a7665f650e6f49fb9dcbfcce84"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "guzzlehttp/uri-template",
+    "version": "v2.0.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/guzzle/uri-template.git",
+    "notice_sha256": [
+      "4265292d1f8887f445cec60fb0d97698603d335ad1bb9b3f988f2a0555c063ae"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "inertiajs/inertia-laravel",
+    "version": "v3.8.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/inertiajs/inertia-laravel.git",
+    "notice_sha256": [
+      "17e3b9936480e5244d88a27da590e87282379e37b8c9e1599f4fe98360a252c2"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "laravel/framework",
+    "version": "v13.44.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/laravel/framework.git",
+    "notice_sha256": [
+      "7b4f9149597fbae2ce689bc9317d1869e17f1b3fa5f01c289998c108f8c37cf7"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "laravel/prompts",
+    "version": "v0.3.28",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/laravel/prompts.git",
+    "notice_sha256": [
+      "7b4f9149597fbae2ce689bc9317d1869e17f1b3fa5f01c289998c108f8c37cf7"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "laravel/serializable-closure",
+    "version": "v2.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/laravel/serializable-closure.git",
+    "notice_sha256": [
+      "7b4f9149597fbae2ce689bc9317d1869e17f1b3fa5f01c289998c108f8c37cf7"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "league/commonmark",
+    "version": "2.10.10",
+    "declared_license": "BSD-3-Clause",
+    "scope": "runtime",
+    "source": "https://github.com/thephpleague/commonmark.git",
+    "notice_sha256": [
+      "80043e4e2ba13ff485810363631657baae7e2a2a02ef62b463bf1661134ac56c"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "league/config",
+    "version": "v1.2.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "runtime",
+    "source": "https://github.com/thephpleague/config.git",
+    "notice_sha256": [
+      "606d0cd2fa9148dceaad6a1f6ccf83dbec4ee375dadc960ab6ad5a18adb6db84"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "league/flysystem",
+    "version": "3.36.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/thephpleague/flysystem.git",
+    "notice_sha256": [
+      "fd2d704048994f2512569d2b0064ae8c91ae9c3bbaf7f6a33d627e3229dcbca3"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "league/flysystem-local",
+    "version": "3.35.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/thephpleague/flysystem-local.git",
+    "notice_sha256": [
+      "fd2d704048994f2512569d2b0064ae8c91ae9c3bbaf7f6a33d627e3229dcbca3"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "league/mime-type-detection",
+    "version": "1.17.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/thephpleague/mime-type-detection.git",
+    "notice_sha256": [
+      "d189ee0791bb4df7efa56d7852450a449673430d395f263d7d0eb524b35d4c42"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "league/uri",
+    "version": "7.10.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/thephpleague/uri.git",
+    "notice_sha256": [
+      "bb7f984073bf5083be5cd56d144bf3508181409ee6a866b51538725a3dd8ce24"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "league/uri-interfaces",
+    "version": "7.10.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/thephpleague/uri-interfaces.git",
+    "notice_sha256": [
+      "bb7f984073bf5083be5cd56d144bf3508181409ee6a866b51538725a3dd8ce24"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "monolog/monolog",
+    "version": "3.13.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/Seldaek/monolog.git",
+    "notice_sha256": [
+      "3a351f8f434ff941f4946afb534f7df1185523638b311c22901631d8882f70e1"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "nesbot/carbon",
+    "version": "3.15.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/CarbonPHP/carbon.git",
+    "notice_sha256": [
+      "57a20d90f47d71dbfbb681c33f909bdc9e3ba2b82eeb187be1ed19a4910a23c5"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "nette/schema",
+    "version": "v1.4.0",
+    "declared_license": "BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only",
+    "scope": "runtime",
+    "source": "https://github.com/nette/schema.git",
+    "notice_sha256": [
+      "b3bc3d38b9ec29d98bc83bd5fa44e583e8303cd97b62d203a9e5e21935126de9"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "nette/utils",
+    "version": "v4.1.6",
+    "declared_license": "BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only",
+    "scope": "runtime",
+    "source": "https://github.com/nette/utils.git",
+    "notice_sha256": [
+      "b3bc3d38b9ec29d98bc83bd5fa44e583e8303cd97b62d203a9e5e21935126de9"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "nunomaduro/termwind",
+    "version": "v2.4.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/nunomaduro/termwind.git",
+    "notice_sha256": [
+      "90c8b018f3de7647f2584e2ffd5e5d5d6e14771b3d1091ffb59096968a904f71"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phpoption/phpoption",
+    "version": "1.10.0",
+    "declared_license": "Apache-2.0",
+    "scope": "runtime",
+    "source": "https://github.com/schmittjoh/php-option.git",
+    "notice_sha256": [
+      "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/clock",
+    "version": "1.0.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/clock.git",
+    "notice_sha256": [
+      "8f35dcf3247dcce7f0c4d1ad51de19726a56a43ced7a59ad1df0378125ac9227"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/container",
+    "version": "2.0.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/container.git",
+    "notice_sha256": [
+      "0688ee39285c33067ad77d82349cdacb5569756bea4398b34bb223af9e57f1c0"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/event-dispatcher",
+    "version": "1.0.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/event-dispatcher.git",
+    "notice_sha256": [
+      "d2e70341a9667b93ad542e4842b0b7022d302aa7c2d2a909b156b8f1e3c4cca8"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/http-client",
+    "version": "1.0.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/http-client.git",
+    "notice_sha256": [
+      "ea5ec78820494a5256b0ccbecef9212bc7b93b797273ab08cc2eaa34e0ab3e50"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/http-factory",
+    "version": "1.1.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/http-factory.git",
+    "notice_sha256": [
+      "d2e70341a9667b93ad542e4842b0b7022d302aa7c2d2a909b156b8f1e3c4cca8"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/http-message",
+    "version": "2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/http-message.git",
+    "notice_sha256": [
+      "8d36e938943b04ef01994bb148793c971685b746d0ced31da03a97594a47ee62"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/log",
+    "version": "3.0.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/log.git",
+    "notice_sha256": [
+      "6e944907067bae93c00a9f2ad51032243820b22df34b77c77690d46cb2e98e24"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "psr/simple-cache",
+    "version": "3.0.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/php-fig/simple-cache.git",
+    "notice_sha256": [
+      "9d7269855b25e36b54461c029260a56c97499a647117ea37f4c5cdfc956a7f8b"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "ramsey/collection",
+    "version": "2.1.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/ramsey/collection.git",
+    "notice_sha256": [
+      "aa1e787bd6d05172d2962fa865a592af00ec474984d6b5bcb9a0df91abe8717d"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "ramsey/uuid",
+    "version": "4.10.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/ramsey/uuid.git",
+    "notice_sha256": [
+      "c391b91a0ff3b0f3746980661bb23754f1c185881a4a56c49591015ddda41a94"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/clock",
+    "version": "v7.4.21",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/clock.git",
+    "notice_sha256": [
+      "6439cc1bba78b7de0c1905b0643679a5a7768ba020a090370d7742030303c6b2"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/console",
+    "version": "v7.4.24",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/console.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/css-selector",
+    "version": "v7.4.22",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/css-selector.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/deprecation-contracts",
+    "version": "v3.8.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/deprecation-contracts.git",
+    "notice_sha256": [
+      "b92809182501f0fa422167ea44484b41877e1736e8283d0377fdc9664bb9a02d"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/error-handler",
+    "version": "v7.4.22",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/error-handler.git",
+    "notice_sha256": [
+      "0bedd88a1c55457e9731dd9b99ceb976675bee5412d9565eb31ac84533df7bb5"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/event-dispatcher",
+    "version": "v7.4.17",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/event-dispatcher.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/event-dispatcher-contracts",
+    "version": "v3.8.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/event-dispatcher-contracts.git",
+    "notice_sha256": [
+      "375396ec5755e9c27dd9c513c0eb4c2923881aba98b941f156e92ed6ec1cfa19"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/finder",
+    "version": "v7.4.25",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/finder.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/http-foundation",
+    "version": "v7.4.25",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/http-foundation.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/http-kernel",
+    "version": "v7.4.25",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/http-kernel.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/mailer",
+    "version": "v7.4.24",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/mailer.git",
+    "notice_sha256": [
+      "0bedd88a1c55457e9731dd9b99ceb976675bee5412d9565eb31ac84533df7bb5"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/mime",
+    "version": "v7.4.24",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/mime.git",
+    "notice_sha256": [
+      "b3c56a3a0faa6defe7ad709b765168c2422642624a0480fa087d8b464c9f1913"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-ctype",
+    "version": "v1.37.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-ctype.git",
+    "notice_sha256": [
+      "375396ec5755e9c27dd9c513c0eb4c2923881aba98b941f156e92ed6ec1cfa19"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-intl-grapheme",
+    "version": "v1.43.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-intl-grapheme.git",
+    "notice_sha256": [
+      "eaa5d6e59ff1d5322ae36d3ab9124460df72d2d0c8af60a99222e8a90dcbdf31"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-intl-idn",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-intl-idn.git",
+    "notice_sha256": [
+      "718d02a093edb2e5e3f6bd9ddf16417b27b66c4af62bee7b8aba64ebebfa6da0"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-intl-normalizer",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-intl-normalizer.git",
+    "notice_sha256": [
+      "eaa5d6e59ff1d5322ae36d3ab9124460df72d2d0c8af60a99222e8a90dcbdf31"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-mbstring",
+    "version": "v1.43.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-mbstring.git",
+    "notice_sha256": [
+      "eaa5d6e59ff1d5322ae36d3ab9124460df72d2d0c8af60a99222e8a90dcbdf31"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-php80",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-php80.git",
+    "notice_sha256": [
+      "b92809182501f0fa422167ea44484b41877e1736e8283d0377fdc9664bb9a02d"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-php82",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-php82.git",
+    "notice_sha256": [
+      "6439cc1bba78b7de0c1905b0643679a5a7768ba020a090370d7742030303c6b2"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-php83",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-php83.git",
+    "notice_sha256": [
+      "6439cc1bba78b7de0c1905b0643679a5a7768ba020a090370d7742030303c6b2"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-php84",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-php84.git",
+    "notice_sha256": [
+      "db54a3771e71cada8e5a5dd11e5533e985117354057fc268129898ef415683b1"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-php85",
+    "version": "v1.44.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-php85.git",
+    "notice_sha256": [
+      "56e762e45c7d6d7873c19a5dac018ca43f5f9a881f8cd9100d1d08d0182b9544"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-php86",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-php86.git",
+    "notice_sha256": [
+      "56e762e45c7d6d7873c19a5dac018ca43f5f9a881f8cd9100d1d08d0182b9544"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-time",
+    "version": "v1.42.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-time.git",
+    "notice_sha256": [
+      "adc974d85813a3a1781d5ffa83a2ca9a6f0e6776a2a5e4b00c6bc8cc20eb1c59"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/polyfill-uuid",
+    "version": "v1.43.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/polyfill-uuid.git",
+    "notice_sha256": [
+      "375396ec5755e9c27dd9c513c0eb4c2923881aba98b941f156e92ed6ec1cfa19"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/process",
+    "version": "v7.4.24",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/process.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/routing",
+    "version": "v7.4.24",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/routing.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/service-contracts",
+    "version": "v3.8.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/service-contracts.git",
+    "notice_sha256": [
+      "375396ec5755e9c27dd9c513c0eb4c2923881aba98b941f156e92ed6ec1cfa19"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/string",
+    "version": "v7.4.25",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/string.git",
+    "notice_sha256": [
+      "0bedd88a1c55457e9731dd9b99ceb976675bee5412d9565eb31ac84533df7bb5"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/translation",
+    "version": "v7.4.24",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/translation.git",
+    "notice_sha256": [
+      "18da7e490d2aa77197a0619b25bcc771a0110132a9d76071665718d3295e73cb"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/translation-contracts",
+    "version": "v3.8.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/translation-contracts.git",
+    "notice_sha256": [
+      "375396ec5755e9c27dd9c513c0eb4c2923881aba98b941f156e92ed6ec1cfa19"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/uid",
+    "version": "v7.4.21",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/uid.git",
+    "notice_sha256": [
+      "b92809182501f0fa422167ea44484b41877e1736e8283d0377fdc9664bb9a02d"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "symfony/var-dumper",
+    "version": "v7.4.24",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/symfony/var-dumper.git",
+    "notice_sha256": [
+      "cbad2ab8fcfa03932eaef0d2c88482f30a4198f18ae7ed6f9cef96a94e861296"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "tijsverkoyen/css-to-inline-styles",
+    "version": "v2.4.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "runtime",
+    "source": "https://github.com/tijsverkoyen/CssToInlineStyles.git",
+    "notice_sha256": [
+      "28bb809fa4dae8ab4a8d26311c8cff9910af2b9ddbcafe1966ab5ce45cc5fa53"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "vlucas/phpdotenv",
+    "version": "v5.8.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "runtime",
+    "source": "https://github.com/phpdotenv/phpdotenv.git",
+    "notice_sha256": [
+      "6e220eb4494c0bf146244805783c1e13e43cba29dd18afe8a5d2e4e30492eb31"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "voku/portable-ascii",
+    "version": "2.1.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://github.com/voku/portable-ascii.git",
+    "notice_sha256": [
+      "e564345a249cd6664d20956857126d364d95f7b4f0f6cf542711a2c14570c97c"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "fakerphp/faker",
+    "version": "v1.24.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://github.com/FakerPHP/Faker.git",
+    "notice_sha256": [
+      "34c5d519a2c335b91abb16d90dddf1d20b7640caabbd0dad0617f5ffc32ee946"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "filp/whoops",
+    "version": "2.19.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://github.com/filp/whoops.git",
+    "notice_sha256": [
+      "1a13e48962d5cafacbac2f0b220d002ef545120681bbdd4cb94ec60af6bd1c73"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "hamcrest/hamcrest-php",
+    "version": "v3.0.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/hamcrest/hamcrest-php.git",
+    "notice_sha256": [
+      "611f7007001f16ca473a780d00b3afc2cc6e345ff2d7579de868f7a2f1ba00df"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "laravel/pint",
+    "version": "v1.32.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://github.com/laravel/pint.git",
+    "notice_sha256": [
+      "7b4f9149597fbae2ce689bc9317d1869e17f1b3fa5f01c289998c108f8c37cf7"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "mockery/mockery",
+    "version": "1.6.15",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/mockery/mockery.git",
+    "notice_sha256": [
+      "b623a8f569e732bffbd9cd5a368f0df00554bca47752e7ad58000818729b21b5",
+      "6137aa38096420359967ae0552e3ffa276b4977956e505351172088d4dd628fa"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "myclabs/deep-copy",
+    "version": "1.14.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://github.com/myclabs/DeepCopy.git",
+    "notice_sha256": [
+      "90007d13610253dfbbe382190c336b50718f8344d5bff230d0580282fb16a7d6"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "nikic/php-parser",
+    "version": "v5.9.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/nikic/PHP-Parser.git",
+    "notice_sha256": [
+      "dd859e107fac9f87a4413ab8c3c96f0f1611a17f596a2db562a5a4f4904c1e97"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "nunomaduro/collision",
+    "version": "v8.9.6",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://github.com/nunomaduro/collision.git",
+    "notice_sha256": [
+      "90c8b018f3de7647f2584e2ffd5e5d5d6e14771b3d1091ffb59096968a904f71"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phar-io/manifest",
+    "version": "2.0.4",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/phar-io/manifest.git",
+    "notice_sha256": [
+      "c882c8ea59ec1a1fdaa12ba56e5464be82c09f6924ed8a04883cec3b5c0126a1"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phar-io/version",
+    "version": "3.2.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/phar-io/version.git",
+    "notice_sha256": [
+      "f24078e519642d911ca010cd683f68ba4cb6ceeef35ce40b479da1ab9ab73427"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phpunit/php-code-coverage",
+    "version": "12.5.8",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/php-code-coverage.git",
+    "notice_sha256": [
+      "45e50b328bedfa6a1106f257f421ede537e392c98c47d00291c7cd662ea02d9b"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phpunit/php-file-iterator",
+    "version": "6.0.2",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/php-file-iterator.git",
+    "notice_sha256": [
+      "45e50b328bedfa6a1106f257f421ede537e392c98c47d00291c7cd662ea02d9b"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phpunit/php-invoker",
+    "version": "6.0.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/php-invoker.git",
+    "notice_sha256": [
+      "781184dbfd950e2361eac195f0677f8de995e77dcf2c28b275f1b88305766365"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phpunit/php-text-template",
+    "version": "5.0.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/php-text-template.git",
+    "notice_sha256": [
+      "45e50b328bedfa6a1106f257f421ede537e392c98c47d00291c7cd662ea02d9b"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phpunit/php-timer",
+    "version": "8.0.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/php-timer.git",
+    "notice_sha256": [
+      "a7d02dc8a24a343c7f3226b58e0a6749cdf426b9f008a1df2e437bd89d7c6943"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "phpunit/phpunit",
+    "version": "12.5.45",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/phpunit.git",
+    "notice_sha256": [
+      "5aa383bf44a3951bb4a2214c740a96e7795e473e1a0abc8d5812e6a3c1dbfc1e"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/cli-parser",
+    "version": "4.2.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/cli-parser.git",
+    "notice_sha256": [
+      "759a5f7f752db78d04d43ec73bf6c0ee4bbec2f8f64596bd95419c17af9f3ed4"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/comparator",
+    "version": "7.1.8",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/comparator.git",
+    "notice_sha256": [
+      "c1b7b5b9bee26266f6d958a8b31b08cdddbf0aec34cc42b12f8b175f93b2dc4f"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/complexity",
+    "version": "5.0.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/complexity.git",
+    "notice_sha256": [
+      "f3b7f57c47d30a716d39846c5cd5482d01437d30b2eb1a97dc7df0d926af5c5f"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/diff",
+    "version": "7.0.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/diff.git",
+    "notice_sha256": [
+      "c1b7b5b9bee26266f6d958a8b31b08cdddbf0aec34cc42b12f8b175f93b2dc4f"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/environment",
+    "version": "8.1.2",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/environment.git",
+    "notice_sha256": [
+      "772a3b8c4e5846485ad60fe7759156408ef00b6d837358716380ee438f6c11a3"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/exporter",
+    "version": "7.0.3",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/exporter.git",
+    "notice_sha256": [
+      "c1b7b5b9bee26266f6d958a8b31b08cdddbf0aec34cc42b12f8b175f93b2dc4f"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/global-state",
+    "version": "8.0.3",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/global-state.git",
+    "notice_sha256": [
+      "5aa383bf44a3951bb4a2214c740a96e7795e473e1a0abc8d5812e6a3c1dbfc1e"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/lines-of-code",
+    "version": "4.0.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/lines-of-code.git",
+    "notice_sha256": [
+      "759a5f7f752db78d04d43ec73bf6c0ee4bbec2f8f64596bd95419c17af9f3ed4"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/object-enumerator",
+    "version": "7.0.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/object-enumerator.git",
+    "notice_sha256": [
+      "b4b44781733a8c15776a738f8dbe599f867e98c2dd9e0b4e766fa6f7cf72fce2"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/object-reflector",
+    "version": "5.0.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/object-reflector.git",
+    "notice_sha256": [
+      "9000f616c81278b859f8b7b7016f54480149b0b0ad819c9c2119c40514f40ba7"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/recursion-context",
+    "version": "7.0.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/recursion-context.git",
+    "notice_sha256": [
+      "bd6164746a2e92bf9fb581f8c691901019004e8c40d558eb01de1a535ccb5508"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/type",
+    "version": "6.0.4",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/type.git",
+    "notice_sha256": [
+      "923961ef4cae167a3569487ae6957f578b29bcd1e6c477092cb2a68c25ebdf11"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "sebastian/version",
+    "version": "6.0.2",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/sebastianbergmann/version.git",
+    "notice_sha256": [
+      "b288407b327ef0e297678bbc8dac11a66230f596180a031659622e09d92b1d0e"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "staabm/side-effects-detector",
+    "version": "1.0.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://github.com/staabm/side-effects-detector.git",
+    "notice_sha256": [
+      "23d428232751fbfd032b47195b3d2a60342d0cf0cdb6e2f474a6b19733e63d75"
+    ]
+  },
+  {
+    "ecosystem": "composer",
+    "package": "theseer/tokenizer",
+    "version": "2.0.1",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://github.com/theseer/tokenizer.git",
+    "notice_sha256": [
+      "2820584a513c2547c81656abe330f414b4b395994d552f4c5e13c3d6e9279a90"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@acemir/cssom",
+    "version": "0.9.33",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@acemir/cssom/-/cssom-0.9.33.tgz",
+    "notice_sha256": [
+      "e539937c489c4928ad7461669ec017f4d916fb3565fc26f5b8a0ce816d2ed23c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@asamuzakjp/css-color",
+    "version": "5.1.11",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@asamuzakjp/css-color/-/css-color-5.1.11.tgz",
+    "notice_sha256": [
+      "bd4539377980dd797fc6a51d90e664e52b2b2625b2158f01d4c68b5fe107eacb"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@asamuzakjp/dom-selector",
+    "version": "6.8.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@asamuzakjp/dom-selector/-/dom-selector-6.8.1.tgz",
+    "notice_sha256": [
+      "7cdf9db3b91cc77b9ec947ad0c7126140f00e34528b67c3a58e9fc1a98055e14"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@asamuzakjp/generational-cache",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@asamuzakjp/generational-cache/-/generational-cache-1.0.1.tgz",
+    "notice_sha256": [
+      "b4206276487160066d7006579da64b1e104f0db639897d5b91babdd0df8165e1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@asamuzakjp/nwsapi",
+    "version": "2.3.9",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@asamuzakjp/nwsapi/-/nwsapi-2.3.9.tgz",
+    "notice_sha256": [
+      "9b0ffd74f2cde7528141cc314ece705490d11054805da4a01ee6149498951b8f"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@babel/code-frame",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.7.tgz",
+    "notice_sha256": [
+      "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@babel/helper-validator-identifier",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz",
+    "notice_sha256": [
+      "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@babel/runtime",
+    "version": "7.29.16",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.16.tgz",
+    "notice_sha256": [
+      "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@bramus/specificity",
+    "version": "2.4.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@bramus/specificity/-/specificity-2.4.5.tgz",
+    "notice_sha256": [
+      "ae842a63dd9bc829c95a2ec22dda25a08e422a368b71dbca67a45cde7c4a4b81"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@csstools/color-helpers",
+    "version": "6.1.3",
+    "declared_license": "MIT-0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@csstools/color-helpers/-/color-helpers-6.1.3.tgz",
+    "notice_sha256": [
+      "947e32047a166cd05f04e45938d172b412c07cbee0b9735afd14bae30e02c2f6"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@csstools/css-calc",
+    "version": "3.4.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@csstools/css-calc/-/css-calc-3.4.4.tgz",
+    "notice_sha256": [
+      "d00d032f517721b45c56c70c46bf904ebb71ad313df4d4db7722266b38069665"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@csstools/css-color-parser",
+    "version": "4.2.8",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@csstools/css-color-parser/-/css-color-parser-4.2.8.tgz",
+    "notice_sha256": [
+      "d00d032f517721b45c56c70c46bf904ebb71ad313df4d4db7722266b38069665"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@csstools/css-parser-algorithms",
+    "version": "4.0.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@csstools/css-parser-algorithms/-/css-parser-algorithms-4.0.3.tgz",
+    "notice_sha256": [
+      "d00d032f517721b45c56c70c46bf904ebb71ad313df4d4db7722266b38069665"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@csstools/css-syntax-patches-for-csstree",
+    "version": "1.1.17",
+    "declared_license": "MIT-0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@csstools/css-syntax-patches-for-csstree/-/css-syntax-patches-for-csstree-1.1.17.tgz",
+    "notice_sha256": [
+      "947e32047a166cd05f04e45938d172b412c07cbee0b9735afd14bae30e02c2f6"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@csstools/css-tokenizer",
+    "version": "4.0.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@csstools/css-tokenizer/-/css-tokenizer-4.0.3.tgz",
+    "notice_sha256": [
+      "d00d032f517721b45c56c70c46bf904ebb71ad313df4d4db7722266b38069665"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint-community/eslint-utils",
+    "version": "4.10.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint-community/eslint-utils/-/eslint-utils-4.10.1.tgz",
+    "notice_sha256": [
+      "fcf6eabf68ca96988a6b506b4fdc6cc32535d80eb2e11c79724af5ac6f50262b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "eslint-visitor-keys",
+    "version": "3.4.3",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz",
+    "notice_sha256": [
+      "d8bf34ff6d190640a01e7704ad78253fc181bc128949d71273fbbaa12f33c0b4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint-community/regexpp",
+    "version": "4.12.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.4.tgz",
+    "notice_sha256": [
+      "fcf6eabf68ca96988a6b506b4fdc6cc32535d80eb2e11c79724af5ac6f50262b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint/config-array",
+    "version": "0.21.2",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint/config-array/-/config-array-0.21.2.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint/config-helpers",
+    "version": "0.4.2",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint/config-helpers/-/config-helpers-0.4.2.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint/core",
+    "version": "0.17.0",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint/core/-/core-0.17.0.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint/eslintrc",
+    "version": "3.3.7",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-3.3.7.tgz",
+    "notice_sha256": [
+      "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint/js",
+    "version": "9.39.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint/js/-/js-9.39.5.tgz",
+    "notice_sha256": [
+      "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint/object-schema",
+    "version": "2.1.7",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint/object-schema/-/object-schema-2.1.7.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@eslint/plugin-kit",
+    "version": "0.4.1",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@eslint/plugin-kit/-/plugin-kit-0.4.1.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@exodus/bytes",
+    "version": "1.16.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@exodus/bytes/-/bytes-1.16.0.tgz",
+    "notice_sha256": [
+      "dbffd380d59504ba19fcf87ff5a1a33c37edf66d5b09966b0ad5368ab87bc2af"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@fontsource-variable/dm-sans",
+    "version": "5.3.0",
+    "declared_license": "OFL-1.1",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@fontsource-variable/dm-sans/-/dm-sans-5.3.0.tgz",
+    "notice_sha256": [
+      "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@fontsource-variable/noto-sans-arabic",
+    "version": "5.3.0",
+    "declared_license": "OFL-1.1",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@fontsource-variable/noto-sans-arabic/-/noto-sans-arabic-5.3.0.tgz",
+    "notice_sha256": [
+      "91053c23e8a0fe5fc9b5fdbe5ff74ceffd66f6f996c123f1a6ca4c23487c1fff"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@fontsource/instrument-serif",
+    "version": "5.3.0",
+    "declared_license": "OFL-1.1",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@fontsource/instrument-serif/-/instrument-serif-5.3.0.tgz",
+    "notice_sha256": [
+      "b6106a757902d2d412e09d94dc4a226fe3da80485208a98003969f1b8b6b1d74"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@hookform/resolvers",
+    "version": "7.0.9",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@hookform/resolvers/-/resolvers-7.0.9.tgz",
+    "notice_sha256": [
+      "e8eeb472f0a5889c2c51625b86a3f9b8630680adb9f49a125352e2e426392780"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@humanfs/core",
+    "version": "0.19.2",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@humanfs/core/-/core-0.19.2.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@humanfs/node",
+    "version": "0.16.8",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@humanfs/node/-/node-0.16.8.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@humanfs/types",
+    "version": "0.15.0",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@humanwhocodes/module-importer",
+    "version": "1.0.1",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@humanwhocodes/module-importer/-/module-importer-1.0.1.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@humanwhocodes/retry",
+    "version": "0.4.3",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@humanwhocodes/retry/-/retry-0.4.3.tgz",
+    "notice_sha256": [
+      "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@inertiajs/core",
+    "version": "3.11.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@inertiajs/core/-/core-3.11.0.tgz",
+    "notice_sha256": [
+      "17e3b9936480e5244d88a27da590e87282379e37b8c9e1599f4fe98360a252c2"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@inertiajs/react",
+    "version": "3.11.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@inertiajs/react/-/react-3.11.0.tgz",
+    "notice_sha256": [
+      "17e3b9936480e5244d88a27da590e87282379e37b8c9e1599f4fe98360a252c2"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@isaacs/nonrecursive-glob-match",
+    "version": "1.1.0",
+    "declared_license": "BlueOak-1.0.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz",
+    "notice_sha256": [
+      "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@jridgewell/gen-mapping",
+    "version": "0.3.13",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+    "notice_sha256": [
+      "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@jridgewell/remapping",
+    "version": "2.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz",
+    "notice_sha256": [
+      "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@jridgewell/resolve-uri",
+    "version": "3.1.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz",
+    "notice_sha256": [
+      "b8778b155bfde5a28b023a558753c0fa058a52bb9de35c343c250be1bbcdedab"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz",
+    "notice_sha256": [
+      "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+    "notice_sha256": [
+      "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@oxc-project/types",
+    "version": "0.160.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@oxc-project/types/-/types-0.160.0.tgz",
+    "notice_sha256": [
+      "95ced5ecf1133fbf41d409b5555c86c344f83f3b019926057ddbc07cfdcc27b3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@playwright/test",
+    "version": "1.65.1",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@playwright/test/-/test-1.65.1.tgz",
+    "notice_sha256": [
+      "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+      "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/primitive",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.2.0.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-compose-refs",
+    "version": "1.1.5",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.5.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-context",
+    "version": "1.3.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.3.0.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-dialog",
+    "version": "1.3.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.3.1.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-dismissable-layer",
+    "version": "1.2.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.2.1.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-focus-guards",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-focus-guards/-/react-focus-guards-1.2.0.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-focus-scope",
+    "version": "1.3.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-focus-scope/-/react-focus-scope-1.3.1.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-id",
+    "version": "1.1.4",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.4.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-portal",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.2.0.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-presence",
+    "version": "1.1.11",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.11.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-primitive",
+    "version": "2.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.2.0.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-slot",
+    "version": "1.5.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.5.0.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-use-callback-ref",
+    "version": "1.1.5",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.5.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-use-controllable-state",
+    "version": "1.3.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.3.0.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-use-effect-event",
+    "version": "0.0.5",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-use-effect-event/-/react-use-effect-event-0.0.5.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@radix-ui/react-use-layout-effect",
+    "version": "1.1.4",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.4.tgz",
+    "notice_sha256": [
+      "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@reduxjs/toolkit",
+    "version": "2.15.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@reduxjs/toolkit/-/toolkit-2.15.0.tgz",
+    "notice_sha256": [
+      "49784961ec6c4941437b7a2c54d8977d0528076a9e7c73dd40f7d0942b8f106d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-android-arm-eabi",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-android-arm64",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-darwin-arm64",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-darwin-x64",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-freebsd-x64",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-linux-arm-gnueabihf",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-linux-arm64-gnu",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-linux-arm64-musl",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-linux-ppc64-gnu",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-linux-s390x-gnu",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-linux-x64-gnu",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-linux-x64-musl",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-openharmony-arm64",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-wasm32-wasi",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-wasm32-wasi/-/binding-wasm32-wasi-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-win32-arm64-msvc",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/binding-win32-x64-msvc",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.3.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@rolldown/pluginutils",
+    "version": "1.1.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.1.1.tgz",
+    "notice_sha256": [
+      "e1919b3b98b8bf6c1b99fcc60a0ed46027c97ac947432e1278446c9606f50161"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@standard-schema/spec",
+    "version": "1.1.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz",
+    "notice_sha256": [
+      "653b779005a3a4d64a7288c940f7b9a0e8f0b1e0375f6aa6af9473caf131e564"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@standard-schema/utils",
+    "version": "0.3.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@standard-schema/utils/-/utils-0.3.0.tgz",
+    "notice_sha256": [
+      "9cf2166507311f427e083ef7671da566949391cb745789abcff8bd43ac26d1f1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/node",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/node/-/node-4.3.5.tgz",
+    "notice_sha256": [
+      "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.3.5.tgz",
+    "notice_sha256": [
+      "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-android-arm64",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-android-arm64/-/oxide-android-arm64-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-darwin-arm64",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-darwin-arm64/-/oxide-darwin-arm64-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-darwin-x64",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-darwin-x64/-/oxide-darwin-x64-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-freebsd-x64",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-freebsd-x64/-/oxide-freebsd-x64-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-linux-arm-gnueabihf",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-linux-arm-gnueabihf/-/oxide-linux-arm-gnueabihf-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-linux-arm64-gnu",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-linux-arm64-gnu/-/oxide-linux-arm64-gnu-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-linux-arm64-musl",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-linux-arm64-musl/-/oxide-linux-arm64-musl-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-linux-x64-gnu",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-linux-x64-gnu/-/oxide-linux-x64-gnu-4.3.5.tgz",
+    "notice_sha256": [
+      "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-linux-x64-musl",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-linux-x64-musl/-/oxide-linux-x64-musl-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-wasm32-wasi",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-wasm32-wasi/-/oxide-wasm32-wasi-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@emnapi/core",
+    "version": "1.11.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "",
+    "notice_sha256": [
+      "2088f55c6731498410b20c95ebd345ed4a4a800bf74c0fba4d282fd2a021daaa"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@emnapi/runtime",
+    "version": "1.11.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "",
+    "notice_sha256": [
+      "2088f55c6731498410b20c95ebd345ed4a4a800bf74c0fba4d282fd2a021daaa"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@emnapi/wasi-threads",
+    "version": "1.2.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "",
+    "notice_sha256": [
+      "2088f55c6731498410b20c95ebd345ed4a4a800bf74c0fba4d282fd2a021daaa"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@napi-rs/wasm-runtime",
+    "version": "1.2.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tybys/wasm-util",
+    "version": "0.10.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tslib",
+    "version": "2.8.1",
+    "declared_license": "0BSD",
+    "scope": "development",
+    "source": "",
+    "notice_sha256": [
+      "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-win32-arm64-msvc",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-win32-arm64-msvc/-/oxide-win32-arm64-msvc-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/oxide-win32-x64-msvc",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.3.5.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@tailwindcss/vite",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.3.5.tgz",
+    "notice_sha256": [
+      "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@testing-library/dom",
+    "version": "10.4.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@testing-library/dom/-/dom-10.4.2.tgz",
+    "notice_sha256": [
+      "bf8fd38056b7606deccfcadb4d8ca1c210082d8ef5513426d2650daedc30bed3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@testing-library/react",
+    "version": "16.3.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@testing-library/react/-/react-16.3.3.tgz",
+    "notice_sha256": [
+      "9680978280d509520d2a7b51e93ffbf7d9ec2b9de4411a6989daba5b659048e0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@testing-library/user-event",
+    "version": "14.6.13",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@testing-library/user-event/-/user-event-14.6.13.tgz",
+    "notice_sha256": [
+      "b5a4028c49c48f820831421de69c8ea83d621a062914bf16739fd0703c7c9fba"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/aria-query",
+    "version": "5.0.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@types/aria-query/-/aria-query-5.0.4.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/chai",
+    "version": "5.2.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-array",
+    "version": "3.2.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.2.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-color",
+    "version": "3.1.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-color/-/d3-color-3.1.3.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-ease",
+    "version": "3.0.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-ease/-/d3-ease-3.0.2.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-interpolate",
+    "version": "3.0.4",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-interpolate/-/d3-interpolate-3.0.4.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-path",
+    "version": "3.1.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-path/-/d3-path-3.1.1.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-scale",
+    "version": "4.0.9",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-scale/-/d3-scale-4.0.9.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-shape",
+    "version": "3.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.2.0.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-time",
+    "version": "3.0.4",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-time/-/d3-time-3.0.4.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/d3-timer",
+    "version": "3.0.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/d3-timer/-/d3-timer-3.0.2.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/deep-eql",
+    "version": "4.0.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/estree",
+    "version": "1.0.11",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/json-schema",
+    "version": "7.0.15",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/react",
+    "version": "19.3.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/react-dom",
+    "version": "19.3.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@types/use-sync-external-store",
+    "version": "0.0.6",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@types/use-sync-external-store/-/use-sync-external-store-0.0.6.tgz",
+    "notice_sha256": [
+      "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/eslint-plugin",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ignore",
+    "version": "7.0.17",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ignore/-/ignore-7.0.17.tgz",
+    "notice_sha256": [
+      "9c94db23dc4b1e9aaee5d195668b916afc71efed54af226b66cf0ccc4389c1c0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/parser",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/project-service",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/project-service/-/project-service-8.74.0.tgz",
+    "notice_sha256": [
+      "053a75a14b7508a897466b65e12797201a06b0e9b5066d1223da72cac99601b5"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/scope-manager",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/tsconfig-utils",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.74.0.tgz",
+    "notice_sha256": [
+      "053a75a14b7508a897466b65e12797201a06b0e9b5066d1223da72cac99601b5"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/type-utils",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/type-utils/-/type-utils-8.74.0.tgz",
+    "notice_sha256": [
+      "f3c51ace7f159b21566d72535e84ff354505ae7ffdca835dac81fcdafbf9e879"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/types",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/types/-/types-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/typescript-estree",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "balanced-match",
+    "version": "4.0.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz",
+    "notice_sha256": [
+      "d408f38ffa3355c5faec517153295338892eb0f1ea43f57874bb23c6075979b5"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "brace-expansion",
+    "version": "5.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.0.tgz",
+    "notice_sha256": [
+      "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "minimatch",
+    "version": "11.0.9",
+    "declared_license": "BlueOak-1.0.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.9.tgz",
+    "notice_sha256": [
+      "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/utils",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@typescript-eslint/visitor-keys",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "eslint-visitor-keys",
+    "version": "5.0.1",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-5.0.1.tgz",
+    "notice_sha256": [
+      "d8bf34ff6d190640a01e7704ad78253fc181bc128949d71273fbbaa12f33c0b4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitejs/plugin-react",
+    "version": "6.3.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.3.0.tgz",
+    "notice_sha256": [
+      "29b68325fe026047d13e187b44c33b2acacf7dc647dec4583702e59f235e13b5"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitest/expect",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitest/expect/-/expect-4.1.12.tgz",
+    "notice_sha256": [
+      "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitest/mocker",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitest/mocker/-/mocker-4.1.12.tgz",
+    "notice_sha256": [
+      "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "magic-string",
+    "version": "0.30.21",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+    "notice_sha256": [
+      "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitest/pretty-format",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-4.1.12.tgz",
+    "notice_sha256": [
+      "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitest/runner",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitest/runner/-/runner-4.1.12.tgz",
+    "notice_sha256": [
+      "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitest/snapshot",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitest/snapshot/-/snapshot-4.1.12.tgz",
+    "notice_sha256": [
+      "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "magic-string",
+    "version": "0.30.21",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+    "notice_sha256": [
+      "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitest/spy",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitest/spy/-/spy-4.1.12.tgz",
+    "notice_sha256": [
+      "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@vitest/utils",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/@vitest/utils/-/utils-4.1.12.tgz",
+    "notice_sha256": [
+      "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@zxing/browser",
+    "version": "0.2.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@zxing/browser/-/browser-0.2.1.tgz",
+    "notice_sha256": [
+      "4c26c3077daa7ce4d56ad91f279fafc395bf33c3a0f1ba9ab8cf511bad148ea5"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "@zxing/text-encoding",
+    "version": "0.9.0",
+    "declared_license": "(Unlicense OR Apache-2.0)",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@zxing/text-encoding/-/text-encoding-0.9.0.tgz",
+    "notice_sha256": [
+      "d1c15dc8470e037b82da06a95b1a91558414a83625549c47dc3997a9985efa17"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "acorn",
+    "version": "8.19.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz",
+    "notice_sha256": [
+      "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "acorn-jsx",
+    "version": "5.3.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/acorn-jsx/-/acorn-jsx-5.3.2.tgz",
+    "notice_sha256": [
+      "cfa72b62b9ae173078823a3796b25c027a9071046a263beddf966df67018ce06"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "agent-base",
+    "version": "7.1.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.4.tgz",
+    "notice_sha256": [
+      "8d8c55319c7729d57be811c747452636688d54f19701ee0752b6b15ad3771d9a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ajv",
+    "version": "6.15.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz",
+    "notice_sha256": [
+      "e85e131fa4ed25538ff1f4962ced1fb6f68b079bd9164a790597a0f30b8fd030"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ansi-regex",
+    "version": "5.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ansi-styles",
+    "version": "4.3.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "argparse",
+    "version": "2.0.1",
+    "declared_license": "Python-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
+    "notice_sha256": [
+      "de4d1f2d2ad5ad0cfd1657a106476b31cb5db5ef9d1ff842b237c0c81f0c8a23"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "aria-hidden",
+    "version": "1.2.6",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz",
+    "notice_sha256": [
+      "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "aria-query",
+    "version": "5.3.0",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/aria-query/-/aria-query-5.3.0.tgz",
+    "notice_sha256": [
+      "c8df456c7ccba74b959087dff494d4ac2a12dfb0400c08b46b2494a08a000567"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "assertion-error",
+    "version": "2.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz",
+    "notice_sha256": [
+      "2130216d5ab4c02134f8247f32999feda0abe1eaf028218baeac445c19ce4cea"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "balanced-match",
+    "version": "1.0.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz",
+    "notice_sha256": [
+      "a1bd5deadb6a06dd74efa852c1b8b23f63b67f2214fbe9c8bd591da51da69268"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "bidi-js",
+    "version": "1.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz",
+    "notice_sha256": [
+      "49d4d143fed599deb502a0fe6e02f49832f87e9a3a4cd0502e469596d50faa6d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "brace-expansion",
+    "version": "1.1.22",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.22.tgz",
+    "notice_sha256": [
+      "68f12f6e2c33688699249c01d8f9623c534da20aa71989c57b061b7bc1676d14"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "callsites",
+    "version": "3.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "chai",
+    "version": "6.3.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/chai/-/chai-6.3.0.tgz",
+    "notice_sha256": [
+      "b181da80336ff9dd1043fc8be1a764d7382363433319aa872e4d2cb5ce2a3066"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "chalk",
+    "version": "4.1.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/chalk/-/chalk-4.1.2.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "color-convert",
+    "version": "2.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz",
+    "notice_sha256": [
+      "693866fc419c6f61c8570438ec00659d156ec2b4d4a4d04091711f5f11a365d4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "color-name",
+    "version": "1.1.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz",
+    "notice_sha256": [
+      "c064f7a3e353bc1bc977f3c897941c75ef763f44f41677e0a15370ca0853d6e2"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "concat-map",
+    "version": "0.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz",
+    "notice_sha256": [
+      "435a6722c786b0a56fbe7387028f1d9d3f3a2d0fb615bb8fee118727c3f59b7b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "convert-source-map",
+    "version": "2.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz",
+    "notice_sha256": [
+      "1fa6ee8bb95a81ae3d73a5bd074a3ac380ffec13697051063ca1a601921b91db"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "cross-spawn",
+    "version": "7.0.6",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz",
+    "notice_sha256": [
+      "aaa78451b6fecd1b9c4594c796c133c0e90cad100372ff8bc6de615e9ef9adf1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "css-tree",
+    "version": "3.2.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/css-tree/-/css-tree-3.2.1.tgz",
+    "notice_sha256": [
+      "719a251ceca49c057ea90a1152af6546b767ec88e6d573bb6324454267b32c22"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "cssstyle",
+    "version": "6.2.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/cssstyle/-/cssstyle-6.2.0.tgz",
+    "notice_sha256": [
+      "768faff9f6908c78d848b18770b2a93e3361d6e2ee35edf45c6a5ddf1f7cb185"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "csstype",
+    "version": "3.2.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
+    "notice_sha256": [
+      "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-array",
+    "version": "3.2.5",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-array/-/d3-array-3.2.5.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-color",
+    "version": "3.1.1",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-color/-/d3-color-3.1.1.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-ease",
+    "version": "3.0.2",
+    "declared_license": "BSD-3-Clause",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.2.tgz",
+    "notice_sha256": [
+      "82f2a38e51f9013690c0cea086e901b33e51b5f0c3ba837941d7a58073c72917"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-format",
+    "version": "3.1.3",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-format/-/d3-format-3.1.3.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-interpolate",
+    "version": "3.0.2",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.2.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-path",
+    "version": "3.1.1",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-path/-/d3-path-3.1.1.tgz",
+    "notice_sha256": [
+      "f5dff44740d51a1849b4d16b657eccf60577fb5d28d8ee46d33dcc780a11f94a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-scale",
+    "version": "4.0.3",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.3.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-shape",
+    "version": "3.2.1",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.1.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-time",
+    "version": "3.1.1",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-time/-/d3-time-3.1.1.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-time-format",
+    "version": "4.1.1",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.1.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "d3-timer",
+    "version": "3.0.2",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.2.tgz",
+    "notice_sha256": [
+      "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "data-urls",
+    "version": "7.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/data-urls/-/data-urls-7.0.0.tgz",
+    "notice_sha256": [
+      "528eec83cb836a0adda9f8fc3d6a2a70a710d6cc0be9a155f92212c8df28acfa"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "debug",
+    "version": "4.4.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+    "notice_sha256": [
+      "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "decimal.js",
+    "version": "10.6.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/decimal.js/-/decimal.js-10.6.0.tgz",
+    "notice_sha256": [
+      "3108b546bcff5d346923a82f48b2d252ca722f9088076db6d145f6b67757ad6c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "decimal.js-light",
+    "version": "2.5.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/decimal.js-light/-/decimal.js-light-2.5.1.tgz",
+    "notice_sha256": [
+      "fc0397fbd5c128bec7edef4e8d3f45e15db5fd043cdd0a2edfc4f14d47fbc3e4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "deep-is",
+    "version": "0.1.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/deep-is/-/deep-is-0.1.4.tgz",
+    "notice_sha256": [
+      "f2042f3634c4136d06b5139c9c6aefb81a3a462b514548bc1845953233dfba98"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "dequal",
+    "version": "2.0.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz",
+    "notice_sha256": [
+      "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "detect-libc",
+    "version": "2.1.2",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz",
+    "notice_sha256": [
+      "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "detect-node-es",
+    "version": "1.1.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/detect-node-es/-/detect-node-es-1.1.0.tgz",
+    "notice_sha256": [
+      "54b32293ea560d22cd9b62af9b2cda1a030d910a48c6601d227c5ff2338d95f8"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "dom-accessibility-api",
+    "version": "0.5.16",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.5.16.tgz",
+    "notice_sha256": [
+      "0ffe67fe630169de46df2d29dc18f5857b4c98f0f95b0cd9e3c21fef51f9a9b8"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "enhanced-resolve",
+    "version": "5.27.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.27.0.tgz",
+    "notice_sha256": [
+      "9068a8782d2fb4c6e432cfa25334efa56f722822180570802bf86e71b6003b1e"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "entities",
+    "version": "9.0.0",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/entities/-/entities-9.0.0.tgz",
+    "notice_sha256": [
+      "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "es-module-lexer",
+    "version": "2.3.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-2.3.2.tgz",
+    "notice_sha256": [
+      "8a4b6c44eebfb026d23719a348145a661a555568dbfdc11618ff2d0dd9306b00"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "es-toolkit",
+    "version": "1.53.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/es-toolkit/-/es-toolkit-1.53.2.tgz",
+    "notice_sha256": [
+      "51f3674294d988d89dbebd31273baaeb3c697a15482d9699b14d1fded2e132a7",
+      "11ee5e3bce9b0a4dde7f73811caf98978e710228d891c3111ad8ef8d7d2a916f"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "escape-string-regexp",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "eslint",
+    "version": "9.39.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz",
+    "notice_sha256": [
+      "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "eslint-scope",
+    "version": "8.4.0",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/eslint-scope/-/eslint-scope-8.4.0.tgz",
+    "notice_sha256": [
+      "d3a724e2ed749f172ff70b62a1d0631b7d4b0ea273782365a3464d4e2d6b6dbd"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "eslint-visitor-keys",
+    "version": "4.2.1",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-4.2.1.tgz",
+    "notice_sha256": [
+      "d8bf34ff6d190640a01e7704ad78253fc181bc128949d71273fbbaa12f33c0b4"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "espree",
+    "version": "10.4.0",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/espree/-/espree-10.4.0.tgz",
+    "notice_sha256": [
+      "26c95937762a3dc17a3934a0a2773c70259ba4bf28dab713c225e4af8eb9d349"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "esquery",
+    "version": "1.7.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/esquery/-/esquery-1.7.0.tgz",
+    "notice_sha256": [
+      "ac68116ae73740de4190892f334992e449a124600924ec761e64319d3aac9e6e"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "esrecurse",
+    "version": "4.3.0",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "estraverse",
+    "version": "5.3.0",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/estraverse/-/estraverse-5.3.0.tgz",
+    "notice_sha256": [
+      "0e74697a68cebdcd61502c30fe80ab7f9e341d995dcd452023654d57133534b1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "estree-walker",
+    "version": "3.0.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz",
+    "notice_sha256": [
+      "8a6dcbabe7179f9c8489c08a7d874d0f1e093ae7449e03756ccf87cb9d0e296e"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "esutils",
+    "version": "2.0.3",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/esutils/-/esutils-2.0.3.tgz",
+    "notice_sha256": [
+      "0e74697a68cebdcd61502c30fe80ab7f9e341d995dcd452023654d57133534b1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "eventemitter3",
+    "version": "5.0.4",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.4.tgz",
+    "notice_sha256": [
+      "3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "expect-type",
+    "version": "1.4.0",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/expect-type/-/expect-type-1.4.0.tgz",
+    "notice_sha256": [
+      "7c6cc83c84eaa249a85bf12fe3eedd831bb50c696e8890b5248223ae68c7b408"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "fast-deep-equal",
+    "version": "3.1.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz",
+    "notice_sha256": [
+      "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "fast-json-stable-stringify",
+    "version": "2.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz",
+    "notice_sha256": [
+      "a833d366242c298cf1b10263516572fb8dcbe68eb5072cdcac2b4546e2b4eb36"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "fast-levenshtein",
+    "version": "2.0.6",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz",
+    "notice_sha256": [
+      "942a98cb8846a6354266193f173c1354615827fbb7d67f68399599dff12c4d6a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "fdir",
+    "version": "6.5.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+    "notice_sha256": [
+      "9a39f2aadab11a3697edd668ff2d8ad885b649737b7ab4d3bf12b34e5ada0c86"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "file-entry-cache",
+    "version": "8.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-8.0.0.tgz",
+    "notice_sha256": [
+      "a0e2f73971f663b49d3c66cc6749fc88de0f475680ccf5b980a9cbcc0c52490f"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "find-up",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "flat-cache",
+    "version": "4.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/flat-cache/-/flat-cache-4.0.1.tgz",
+    "notice_sha256": [
+      "a6a23fb76d91d98669f5ed6eb58213df594ab2d56c9e981ae021b194e3d662a7"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "flatted",
+    "version": "3.4.4",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/flatted/-/flatted-3.4.4.tgz",
+    "notice_sha256": [
+      "148718606d34f467fd08a2176bb4c1ab275f999576f779368503d8d3e3642861"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "framer-motion",
+    "version": "14.14.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/framer-motion/-/framer-motion-14.14.0.tgz",
+    "notice_sha256": [
+      "5ff46083b88563822b0560dd6221ab89d2f74bc97a52d4c97a75020fd62c6f32"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "fsevents",
+    "version": "2.3.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "get-nonce",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/get-nonce/-/get-nonce-1.0.1.tgz",
+    "notice_sha256": [
+      "acf3b087b348d2f2e731b9d4131af185aad694c1204ce14a46909483fd42da05"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "glob-parent",
+    "version": "6.0.2",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz",
+    "notice_sha256": [
+      "fc68eb8f1c8e1d6b8be50f3c177927e24791cae7dc251e6253a012f37926a30c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "globals",
+    "version": "14.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/globals/-/globals-14.0.0.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "graceful-fs",
+    "version": "4.2.12",
+    "declared_license": "BlueOak-1.0.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.12.tgz",
+    "notice_sha256": [
+      "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "has-flag",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "html-encoding-sniffer",
+    "version": "6.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/html-encoding-sniffer/-/html-encoding-sniffer-6.0.0.tgz",
+    "notice_sha256": [
+      "528eec83cb836a0adda9f8fc3d6a2a70a710d6cc0be9a155f92212c8df28acfa"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "http-proxy-agent",
+    "version": "7.0.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/http-proxy-agent/-/http-proxy-agent-7.0.2.tgz",
+    "notice_sha256": [
+      "71368fd0f5b4129191e9afcd1e1ef2dc89a9090d3e4d80bbab92dafd032b3bef"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "https-proxy-agent",
+    "version": "7.0.6",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz",
+    "notice_sha256": [
+      "8d8c55319c7729d57be811c747452636688d54f19701ee0752b6b15ad3771d9a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ignore",
+    "version": "5.3.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ignore/-/ignore-5.3.2.tgz",
+    "notice_sha256": [
+      "9c94db23dc4b1e9aaee5d195668b916afc71efed54af226b66cf0ccc4389c1c0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "immer",
+    "version": "11.2.13",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/immer/-/immer-11.2.13.tgz",
+    "notice_sha256": [
+      "99cf22f6960a6fe228ec84ea9aefb0d75b27999ece83a3a9801e1c2081fa270b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "import-fresh",
+    "version": "3.3.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "imurmurhash",
+    "version": "0.1.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "internmap",
+    "version": "2.0.3",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz",
+    "notice_sha256": [
+      "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "is-extglob",
+    "version": "2.1.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz",
+    "notice_sha256": [
+      "73b5283588baa142c5baaef5f56d3e8fdea7a30b214e8c5737e87640f882453a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "is-glob",
+    "version": "4.0.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz",
+    "notice_sha256": [
+      "4cd903859549d4b20b571041f96dfae1136ed079c476126268f9d7cc1b611150"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "is-potential-custom-element-name",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/is-potential-custom-element-name/-/is-potential-custom-element-name-1.0.1.tgz",
+    "notice_sha256": [
+      "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "isexe",
+    "version": "2.0.0",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz",
+    "notice_sha256": [
+      "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "jiti",
+    "version": "2.7.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz",
+    "notice_sha256": [
+      "46231df5a7733c3f52f11b71f3df61813007745b62b09031acfb45fb42d75082"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "js-tokens",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz",
+    "notice_sha256": [
+      "2213d91c606205c71eb051a199478cdc2adde945893404d7f1421436dd6d5cc1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "js-yaml",
+    "version": "4.3.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.2.tgz",
+    "notice_sha256": [
+      "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "jsdom",
+    "version": "28.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/jsdom/-/jsdom-28.1.0.tgz",
+    "notice_sha256": [
+      "242d37e7cab25cbafc36cc973ee88f9345fddf066afe4f72b7ac3d9ad4e24cce"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "json-buffer",
+    "version": "3.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/json-buffer/-/json-buffer-3.0.1.tgz",
+    "notice_sha256": [
+      "715f1f0f2eb7688e53e4e958acdc7fc9e365ae3eaf26efc2604b93cc65fdc3f5"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "json-schema-traverse",
+    "version": "0.4.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz",
+    "notice_sha256": [
+      "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "json-stable-stringify-without-jsonify",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz",
+    "notice_sha256": [
+      "435a6722c786b0a56fbe7387028f1d9d3f3a2d0fb615bb8fee118727c3f59b7b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "keyv",
+    "version": "4.5.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/keyv/-/keyv-4.5.4.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "laravel-precognition",
+    "version": "2.1.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/laravel-precognition/-/laravel-precognition-2.1.1.tgz",
+    "notice_sha256": [
+      "7b4f9149597fbae2ce689bc9317d1869e17f1b3fa5f01c289998c108f8c37cf7"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "laravel-vite-plugin",
+    "version": "3.2.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/laravel-vite-plugin/-/laravel-vite-plugin-3.2.1.tgz",
+    "notice_sha256": [
+      "7b4f9149597fbae2ce689bc9317d1869e17f1b3fa5f01c289998c108f8c37cf7"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "levn",
+    "version": "0.4.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/levn/-/levn-0.4.1.tgz",
+    "notice_sha256": [
+      "b9eb082c39fe245e38793699074c394c43a722c51fce031c3c165cb92a31035c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz",
+    "notice_sha256": [
+      "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-android-arm64",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-android-arm64/-/lightningcss-android-arm64-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-darwin-arm64",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-darwin-arm64/-/lightningcss-darwin-arm64-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-darwin-x64",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-darwin-x64/-/lightningcss-darwin-x64-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-freebsd-x64",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-freebsd-x64/-/lightningcss-freebsd-x64-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-linux-arm-gnueabihf",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf/-/lightningcss-linux-arm-gnueabihf-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-linux-arm64-gnu",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-linux-arm64-gnu/-/lightningcss-linux-arm64-gnu-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-linux-arm64-musl",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-linux-arm64-musl/-/lightningcss-linux-arm64-musl-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-linux-x64-gnu",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-linux-x64-gnu/-/lightningcss-linux-x64-gnu-1.33.0.tgz",
+    "notice_sha256": [
+      "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-linux-x64-musl",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-linux-x64-musl/-/lightningcss-linux-x64-musl-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-win32-arm64-msvc",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-win32-arm64-msvc/-/lightningcss-win32-arm64-msvc-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lightningcss-win32-x64-msvc",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "locate-path",
+    "version": "6.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/locate-path/-/locate-path-6.0.0.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lodash.merge",
+    "version": "4.6.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lodash.merge/-/lodash.merge-4.6.2.tgz",
+    "notice_sha256": [
+      "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lru-cache",
+    "version": "11.5.3",
+    "declared_license": "BlueOak-1.0.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.3.tgz",
+    "notice_sha256": [
+      "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lucide-react",
+    "version": "1.83.0",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.83.0.tgz",
+    "notice_sha256": [
+      "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lz-string",
+    "version": "1.5.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/lz-string/-/lz-string-1.5.0.tgz",
+    "notice_sha256": [
+      "433fc9dfe659dbfb1e91eed8351f13651e97bfa3ac6d03394c3d63f61d4bbc80"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "magic-string",
+    "version": "1.4.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/magic-string/-/magic-string-1.4.5.tgz",
+    "notice_sha256": [
+      "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "mdn-data",
+    "version": "2.27.1",
+    "declared_license": "CC0-1.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/mdn-data/-/mdn-data-2.27.1.tgz",
+    "notice_sha256": [
+      "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "minimatch",
+    "version": "3.1.5",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/minimatch/-/minimatch-3.1.5.tgz",
+    "notice_sha256": [
+      "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "motion",
+    "version": "14.14.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/motion/-/motion-14.14.0.tgz",
+    "notice_sha256": [
+      "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "motion-dom",
+    "version": "14.14.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/motion-dom/-/motion-dom-14.14.0.tgz",
+    "notice_sha256": [
+      "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "motion-utils",
+    "version": "14.7.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/motion-utils/-/motion-utils-14.7.0.tgz",
+    "notice_sha256": [
+      "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ms",
+    "version": "2.1.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+    "notice_sha256": [
+      "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "nanoid",
+    "version": "3.3.20",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+    "notice_sha256": [
+      "da4db1480d9beea3483a2eda5c53b22238d0827d57da162b48f122e04d2d9987"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "napi-windows-process-start-time",
+    "version": "0.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/napi-windows-process-start-time/-/napi-windows-process-start-time-0.1.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "natural-compare",
+    "version": "1.4.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "obug",
+    "version": "2.2.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/obug/-/obug-2.2.1.tgz",
+    "notice_sha256": [
+      "ee48679d379ca6b4493d5e231094d85f818dd9be40b1a4f234fb7ff657ee35d9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "optionator",
+    "version": "0.9.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/optionator/-/optionator-0.9.4.tgz",
+    "notice_sha256": [
+      "b9eb082c39fe245e38793699074c394c43a722c51fce031c3c165cb92a31035c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "p-limit",
+    "version": "3.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/p-limit/-/p-limit-3.1.0.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "p-locate",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/p-locate/-/p-locate-5.0.0.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "parent-module",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "parse5",
+    "version": "8.1.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/parse5/-/parse5-8.1.1.tgz",
+    "notice_sha256": [
+      "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "path-exists",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/path-exists/-/path-exists-4.0.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "path-key",
+    "version": "3.1.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "pathe",
+    "version": "2.0.3",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz",
+    "notice_sha256": [
+      "52e92576851154bad7737e90cc72818936f43665cb0e3f7428ed8edc8cc5709b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "picocolors",
+    "version": "1.1.1",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+    "notice_sha256": [
+      "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "picomatch",
+    "version": "4.0.7",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
+    "notice_sha256": [
+      "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "playwright",
+    "version": "1.65.1",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/playwright/-/playwright-1.65.1.tgz",
+    "notice_sha256": [
+      "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+      "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "playwright-core",
+    "version": "1.65.1",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.1.tgz",
+    "notice_sha256": [
+      "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+      "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "postcss",
+    "version": "8.5.34",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/postcss/-/postcss-8.5.34.tgz",
+    "notice_sha256": [
+      "5be1f3465bba68a626777f984878814aaf35e7ef8e9fd314d469bcf887050fb8"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "prelude-ls",
+    "version": "1.2.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz",
+    "notice_sha256": [
+      "b9eb082c39fe245e38793699074c394c43a722c51fce031c3c165cb92a31035c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "pretty-format",
+    "version": "27.5.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/pretty-format/-/pretty-format-27.5.1.tgz",
+    "notice_sha256": [
+      "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ansi-styles",
+    "version": "5.2.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-5.2.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react-is",
+    "version": "17.0.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/react-is/-/react-is-17.0.2.tgz",
+    "notice_sha256": [
+      "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "punycode",
+    "version": "2.3.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz",
+    "notice_sha256": [
+      "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "qrcode.react",
+    "version": "4.2.0",
+    "declared_license": "ISC",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/qrcode.react/-/qrcode.react-4.2.0.tgz",
+    "notice_sha256": [
+      "908a4454d01d77cd6a0ae1eea0bafaa74a2e3befdbc4b7b714de2499a22351ce"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react",
+    "version": "19.3.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+    "notice_sha256": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react-dom",
+    "version": "19.3.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+    "notice_sha256": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react-hook-form",
+    "version": "7.92.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.92.0.tgz",
+    "notice_sha256": [
+      "e8eeb472f0a5889c2c51625b86a3f9b8630680adb9f49a125352e2e426392780"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react-redux",
+    "version": "9.3.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react-redux/-/react-redux-9.3.1.tgz",
+    "notice_sha256": [
+      "f2da73c752c6b87624755edacf927cbd915fa76555d383e74494bad4a5155ab3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react-remove-scroll",
+    "version": "2.7.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react-remove-scroll/-/react-remove-scroll-2.7.2.tgz",
+    "notice_sha256": [
+      "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react-remove-scroll-bar",
+    "version": "2.3.8",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react-remove-scroll-bar/-/react-remove-scroll-bar-2.3.8.tgz",
+    "notice_sha256": [
+      "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "react-style-singleton",
+    "version": "2.2.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react-style-singleton/-/react-style-singleton-2.2.3.tgz",
+    "notice_sha256": [
+      "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "recharts",
+    "version": "3.11.2",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/recharts/-/recharts-3.11.2.tgz",
+    "notice_sha256": [
+      "2d3aa48a8d1d3b93093680e8e68d3a64cfb590c3ade377ffcaefc69dac7c2ce5"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "redux",
+    "version": "5.0.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/redux/-/redux-5.0.1.tgz",
+    "notice_sha256": [
+      "f2da73c752c6b87624755edacf927cbd915fa76555d383e74494bad4a5155ab3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "redux-thunk",
+    "version": "3.1.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/redux-thunk/-/redux-thunk-3.1.0.tgz",
+    "notice_sha256": [
+      "635da794c92d278f8355428be0f9922d643f556d4f75f33fe4aca6b98d27affe"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "require-from-string",
+    "version": "2.0.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz",
+    "notice_sha256": [
+      "6ee0feb1f6ef996ff5a68600f8cf98909cf412d39ef3cdceaefd87d636fa1b7f"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "reselect",
+    "version": "5.2.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/reselect/-/reselect-5.2.0.tgz",
+    "notice_sha256": [
+      "e98047a5dee068b33f82e8c4b7a63037b5108c93393198efd4097753004af5dd"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "resolve-from",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "rolldown",
+    "version": "1.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/rolldown/-/rolldown-1.3.4.tgz",
+    "notice_sha256": [
+      "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+      "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "saxes",
+    "version": "6.0.0",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/saxes/-/saxes-6.0.0.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "scheduler",
+    "version": "0.28.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz",
+    "notice_sha256": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "semver",
+    "version": "7.8.6",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+    "notice_sha256": [
+      "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "shebang-command",
+    "version": "2.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz",
+    "notice_sha256": [
+      "69dee148a2cc470554dfa7142e830662062394d0fe67cddd379aba90dc60d6b3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "shebang-regex",
+    "version": "3.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "siginfo",
+    "version": "2.0.0",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/siginfo/-/siginfo-2.0.0.tgz",
+    "notice_sha256": [
+      "3bdddf0b9b08aaa2fe4365b803fc958ed32c0597ca0bd727be8d9fcb8b248d18"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "source-map-js",
+    "version": "1.2.4",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.4.tgz",
+    "notice_sha256": [
+      "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "stackback",
+    "version": "0.0.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/stackback/-/stackback-0.0.2.tgz",
+    "notice_sha256": []
+  },
+  {
+    "ecosystem": "npm",
+    "package": "std-env",
+    "version": "4.3.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/std-env/-/std-env-4.3.0.tgz",
+    "notice_sha256": [
+      "a6f36438e46fb911859f3b9c4cad045ba64e1af3d8f4512c60258fa2d7552d28"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "strip-json-comments",
+    "version": "3.1.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-3.1.1.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "supports-color",
+    "version": "7.2.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/supports-color/-/supports-color-7.2.0.tgz",
+    "notice_sha256": [
+      "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "symbol-tree",
+    "version": "3.2.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/symbol-tree/-/symbol-tree-3.2.4.tgz",
+    "notice_sha256": [
+      "9ea1eccdabe469767a9edb9249a840b2461cf91b2434bf8a3e2fc1f414311cb1"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tailwindcss",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.5.tgz",
+    "notice_sha256": [
+      "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tapable",
+    "version": "2.3.4",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tapable/-/tapable-2.3.4.tgz",
+    "notice_sha256": [
+      "824ef6c33ae5ecbbab65d37f2b37da2bfc81d76cf7676ec0f59d00a0a38bdb75"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tiny-invariant",
+    "version": "1.3.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/tiny-invariant/-/tiny-invariant-1.3.3.tgz",
+    "notice_sha256": [
+      "b1c501095de70182748cb8e8d97ac5577701a4ef3b755ba30d59fd87b24bdb0f"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tinybench",
+    "version": "2.9.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tinybench/-/tinybench-2.9.0.tgz",
+    "notice_sha256": [
+      "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tinyexec",
+    "version": "1.4.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tinyexec/-/tinyexec-1.4.0.tgz",
+    "notice_sha256": [
+      "f95f668fe64081ddb4153b322e34fdd719b991285ed08177d5ad7133b7988d92"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tinyglobby",
+    "version": "0.2.17",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz",
+    "notice_sha256": [
+      "22c68811e174cbbfb3813d4135918df4f540959c14d872e601d9abe83d3cde8f"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tinyrainbow",
+    "version": "3.2.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-3.2.0.tgz",
+    "notice_sha256": [
+      "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tldts",
+    "version": "7.6.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tldts/-/tldts-7.6.2.tgz",
+    "notice_sha256": [
+      "c64182d48160db948b6aa97a984f1a32974ce4d2053900361264cd33853796cb"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tldts-core",
+    "version": "7.6.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tldts-core/-/tldts-core-7.6.2.tgz",
+    "notice_sha256": [
+      "c64182d48160db948b6aa97a984f1a32974ce4d2053900361264cd33853796cb"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tough-cookie",
+    "version": "6.1.0",
+    "declared_license": "BSD-3-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tough-cookie/-/tough-cookie-6.1.0.tgz",
+    "notice_sha256": [
+      "22ec6791c91ba42c0516a05f4cbdde019aae4687f8a38c5ca7e8a69ee68f851d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tr46",
+    "version": "6.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/tr46/-/tr46-6.0.0.tgz",
+    "notice_sha256": [
+      "499d6d466d064e0460427967a344e2a32fcb86ea8c6cd1a285ec4f1fa03fba67"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ts-api-utils",
+    "version": "2.5.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-2.5.0.tgz",
+    "notice_sha256": [
+      "76c9d5f5ea942054715c026f33f8717c9e24603196a3737b8899afa216bcbdab"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tslib",
+    "version": "2.9.1",
+    "declared_license": "0BSD",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz",
+    "notice_sha256": [
+      "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "type-check",
+    "version": "0.4.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/type-check/-/type-check-0.4.0.tgz",
+    "notice_sha256": [
+      "b9eb082c39fe245e38793699074c394c43a722c51fce031c3c165cb92a31035c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "typescript",
+    "version": "5.9.3",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+    "notice_sha256": [
+      "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "typescript-eslint",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.74.0.tgz",
+    "notice_sha256": [
+      "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "undici",
+    "version": "7.30.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/undici/-/undici-7.30.2.tgz",
+    "notice_sha256": [
+      "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "uri-js",
+    "version": "4.4.1",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz",
+    "notice_sha256": [
+      "0af366eff4c01ec147c9c61ea9e8ffad64a4294754c9d79355f3fd1b97cb2fb9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "use-callback-ref",
+    "version": "1.3.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/use-callback-ref/-/use-callback-ref-1.3.3.tgz",
+    "notice_sha256": [
+      "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "use-sidecar",
+    "version": "1.1.3",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/use-sidecar/-/use-sidecar-1.1.3.tgz",
+    "notice_sha256": [
+      "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "use-sync-external-store",
+    "version": "1.7.0",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz",
+    "notice_sha256": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "victory-vendor",
+    "version": "38.1.1",
+    "declared_license": "MIT AND ISC AND BSD-3-Clause",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/victory-vendor/-/victory-vendor-38.1.1.tgz",
+    "notice_sha256": [
+      "909af77588b84d9e557d26c4bd1a26a282aaba7123c4a839c75287c803166955"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "vite",
+    "version": "8.4.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/vite/-/vite-8.4.0.tgz",
+    "notice_sha256": [
+      "2766dec1874ab68acb200d6dd68c846482250d7fa245710eced29f6348c51d44"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "vite-plugin-full-reload",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/vite-plugin-full-reload/-/vite-plugin-full-reload-1.2.0.tgz",
+    "notice_sha256": [
+      "6a26597a52ff1bc9c56862e29a21561f2c7c403b826dc6003a79f342bace9c1d"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "picomatch",
+    "version": "2.3.2",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz",
+    "notice_sha256": [
+      "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "vitest",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/vitest/-/vitest-4.1.12.tgz",
+    "notice_sha256": [
+      "881d660c26831481b697e39724d4a35c9f86e07b67156d4aeb693a0b39910435"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "magic-string",
+    "version": "0.30.21",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+    "notice_sha256": [
+      "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "w3c-xmlserializer",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/w3c-xmlserializer/-/w3c-xmlserializer-5.0.0.tgz",
+    "notice_sha256": [
+      "ab654de803cdaa9e2819ab2e934bdf7f757e308649ec231d78e80e92425cdc34"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "webidl-conversions",
+    "version": "8.0.1",
+    "declared_license": "BSD-2-Clause",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-8.0.1.tgz",
+    "notice_sha256": [
+      "a889cc4dbee2ae172c179856b25d75b0b7a5a136e1b97109b9b590b2ff1a879c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "whatwg-mimetype",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-5.0.0.tgz",
+    "notice_sha256": [
+      "528eec83cb836a0adda9f8fc3d6a2a70a710d6cc0be9a155f92212c8df28acfa"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "whatwg-url",
+    "version": "16.0.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/whatwg-url/-/whatwg-url-16.0.1.tgz",
+    "notice_sha256": [
+      "db480f236292a093e77a83c35431a8496624e1e664a3547768a9ce2bdde39877"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "which",
+    "version": "2.0.2",
+    "declared_license": "ISC",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/which/-/which-2.0.2.tgz",
+    "notice_sha256": [
+      "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "why-is-node-running",
+    "version": "2.3.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz",
+    "notice_sha256": [
+      "6a134e51aa31496c15a741592fc5d782b2dbf8d8b6b8524e15c8520ae0cd6374"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "word-wrap",
+    "version": "1.2.5",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz",
+    "notice_sha256": [
+      "73b5283588baa142c5baaef5f56d3e8fdea7a30b214e8c5737e87640f882453a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "xml-name-validator",
+    "version": "5.0.0",
+    "declared_license": "Apache-2.0",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/xml-name-validator/-/xml-name-validator-5.0.0.tgz",
+    "notice_sha256": [
+      "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "xmlchars",
+    "version": "2.2.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/xmlchars/-/xmlchars-2.2.0.tgz",
+    "notice_sha256": [
+      "45d196313c2647d313cc65ca9b093d2d6974b64d35ee7346f2c60c9d518dff2c"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "yocto-queue",
+    "version": "0.1.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz",
+    "notice_sha256": [
+      "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "zod",
+    "version": "4.6.7",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz",
+    "notice_sha256": [
+      "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+    ]
+  }
+]
