@@ -3,6 +3,8 @@
 namespace App\Http\Controllers;
 
 use App\Domain\Tenant;
+use App\Jobs\SendProgramAnnouncement;
+use App\Models\Program;
 use App\Models\User;
 use App\Services\Entitlements;
 use Illuminate\Http\Request;
@@ -33,7 +35,7 @@ class ShopController extends Controller
     {
         $b = $this->owner($r);
 
-        return view('operations.shop', ['page' => $page, 'business' => $b, 'branches' => DB::table('branches')->where('business_id', $b->id)->orderBy('name')->get(),
+        return view('operations.shop', ['page' => $page, 'business' => $b, 'programs' => Program::where('business_id', $b->id)->orderBy('name')->get(['id', 'name']), 'branches' => DB::table('branches')->where('business_id', $b->id)->orderBy('name')->get(),
             'staff' => User::where('business_id', $b->id)->whereIn('role', ['staff', 'manager'])->orderBy('name')->get(),
             'invites' => DB::table('staff_invitations')->where('business_id', $b->id)->whereNull('accepted_at')->where('expires_at', '>', now())->get()]);
     }
@@ -62,7 +64,7 @@ class ShopController extends Controller
         $b->settings = array_merge($b->settings ?? [], ['accent' => $d['accent']]);
         $b->save();
 
-        return back()->with('status', 'Business profile saved.');
+        return $r->expectsJson() ? response()->json(['ok' => true]) : back()->with('status', 'Business profile saved.');
     }
 
     public function branch(Request $r, int $id)
@@ -133,7 +135,7 @@ class ShopController extends Controller
             $u = new User(['name' => $d['name'], 'email' => $invite->email, 'password' => $d['password']]);
             $u->forceFill(['email_verified_at' => now(), 'role' => $invite->role, 'branch_id' => $invite->branch_id, 'business_id' => $invite->business_id])->save();
             DB::table('staff_invitations')->where('id', $invite->id)->update(['accepted_at' => now()]);
-            Tenant::audit($invite->business_id,$u->id,'staff.joined');
+            Tenant::audit($invite->business_id, $u->id, 'staff.joined');
 
             return $u;
         });
@@ -141,5 +143,24 @@ class ShopController extends Controller
         $r->session()->regenerate();
 
         return redirect('/scanner');
+    }
+
+    public function announce(Request $request)
+    {
+        $business = $this->owner($request);
+        abort_if($request->user()->demo_group, 403);
+        $data = $request->validate([
+            'program_id' => ['required', Rule::exists('programs', 'id')->where('business_id', $business->id)],
+            'title' => 'required|string|max:90',
+            'message' => 'required|string|max:450',
+        ]);
+
+        DB::transaction(function () use ($business, $request, $data) {
+            Entitlements::assertOperational($business->id);
+            SendProgramAnnouncement::dispatch($business->id, $data['program_id'], $data['title'], $data['message'])->afterCommit();
+            Tenant::audit($business->id, $request->user()->id, 'program.announcement', ['program_id' => $data['program_id']]);
+        });
+
+        return back()->with('status', 'Announcement queued for customers who opted in.');
     }
 }

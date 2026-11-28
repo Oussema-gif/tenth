@@ -132,6 +132,6 @@ class AccountController extends Controller
     {
         $r->fulfill();
 
-        return redirect('/account')->with('status','Email verified.');
+        return redirect('/account')->with('status', 'Email verified.');
     }
 }

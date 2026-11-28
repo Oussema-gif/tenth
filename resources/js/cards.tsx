@@ -1,0 +1,31 @@
+import {Asterisk,Bean,Check,Cherry,Coffee,Croissant,Flower2,Gem,Gift,Leaf,Scissors,ShoppingBag,Sparkle,Sun,Waves,type LucideIcon} from 'lucide-react';
+import type {CSSProperties} from 'react';
+import type {Design} from './types';
+import {useLocale} from './ui';
+
+export const templates=[
+  {id:'neighborhood-coffee',name:'Neighborhood Coffee',shop:'Daybreak Coffee',subtitle:'COFFEE CLUB',reward:'A coffee on the house',bg:'#214938',fg:'#f6ecd1',accent:'#d6e5ae',icon:Coffee},
+  {id:'sunday-bakery',name:'Sunday Bakery',shop:'Sunday Bakery',subtitle:'THE BREAD CLUB',reward:'A pastry of your choice',bg:'#f5c7ab',fg:'#63301e',accent:'#8c4436',icon:Croissant},
+  {id:'the-barber',name:'The Barber',shop:'The Barber Dept.',subtitle:'GROOMING SOCIETY',reward:'A complimentary trim',bg:'#e8e9df',fg:'#1d344c',accent:'#334d64',icon:Scissors},
+  {id:'botanical',name:'Botanical',shop:'Botanical',subtitle:'FLOWER MARKET',reward:'A seasonal bouquet',bg:'#cfdcbd',fg:'#304d37',accent:'#506a41',icon:Leaf},
+  {id:'modern-retail',name:'Modern Retail',shop:'FORM / STORE',subtitle:'INDEPENDENT GOODS',reward:'A store discount',bg:'#e4b652',fg:'#30291b',accent:'#554022',icon:ShoppingBag},
+  {id:'midnight',name:'Midnight',shop:'Midnight Social',subtitle:'THE AFTERHOURS CLUB',reward:'A signature drink',bg:'#30293e',fg:'#f1dbff',accent:'#dcadeb',icon:Sparkle},
+  {id:'paper-ink',name:'Paper & Ink',shop:'Paper & Ink',subtitle:'STATIONERY SOCIETY',reward:'A pocket notebook',bg:'#efe5cb',fg:'#33312a',accent:'#514d40',icon:Asterisk},
+  {id:'everyday-essentials',name:'Everyday Essentials',shop:'Everyday Goods',subtitle:'NEIGHBORHOOD MARKET',reward:'A market treat',bg:'#e6dfb8',fg:'#634330',accent:'#904f32',icon:Cherry}
+] as const;
+export type Template=typeof templates[number];
+export function getTemplate(id?:string){return templates.find(p=>p.id===id||p.name.toLowerCase()===id?.toLowerCase())||templates[0];}
+export function contrast(a:string,b:string){const luminosity=(hex:string)=>{const rgb=hex.replace('#','').match(/../g);if(!rgb||rgb.length!==3)return 0;const [r,g,bl]=rgb.map(x=>{const c=parseInt(x,16)/255;return c<=.04045?c/12.92:((c+.055)/1.055)**2.4});return r*.2126+g*.7152+bl*.0722};const x=luminosity(a),y=luminosity(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)}
+export function CoffeeArt(){return <svg viewBox="0 0 128 110" className="coffee-art" fill="none" stroke="currentColor" strokeLinecap="round" aria-hidden="true"><g strokeWidth="2"><path d="M15 53c2 22 16 35 40 35s38-14 42-35M94 54c21-11 28 9 15 18-5 3-10 4-18 5"/><ellipse cx="56" cy="52" rx="41" ry="9"/><ellipse cx="56" cy="52" rx="30" ry="5"/><path d="M25 77C2 80 4 89 19 95c22 9 64 8 86-2 16-8 9-14-8-15M16 89c18 9 57 11 84 1M44 38c-13-12 8-12 0-25m13 21c-5-5 8-11 2-22m9 27c-7-8 7-10 5-17M27 62c2 8 6 14 14 18"/></g><g strokeWidth="1"><path d="M32 67l7 8m-2-8 6 7m1-5 5 5m2-4 4 4m2-4 3 3m3-4 3 2m2-3 3 2m-29 16q13 3 26 0M42 55q13-5 24-2"/><path d="m13 32 6 5m-4-14 8 9m63-9-4 7m-56-12 3 6"/></g></svg>}
+const icons:Record<string,LucideIcon>={coffee:Coffee,flower:Flower2,star:Sparkle,sun:Sun,gem:Gem,bean:Bean,leaf:Leaf,check:Check};
+export function LoyaltyCard({template,name,reward,design={},target=10,balance=0,type='stamps',sample=false}:{template?:string;name?:string;reward?:string;design?:Design|null;target?:number;balance?:number;type?:string;sample?:boolean}){
+ const {t,locale}=useLocale();const preset=getTemplate(template);const cfg=design||{};const Icon=icons[cfg.icon||'']||preset.icon;const Motif=preset.icon;const formatter=new Intl.NumberFormat(locale);
+ const style={'--card-bg':cfg.background||preset.bg,'--card-ink':cfg.foreground||preset.fg,'--card-accent':cfg.accent||preset.accent,fontFamily:cfg.typeface==='mono'?'monospace':undefined} as CSSProperties;
+ return <div style={style} className={'loyalty-card tpl-'+preset.id+' pattern-'+(cfg.pattern||'default')+' shape-'+(cfg.shape||'round')} dir="ltr">
+   <div className="card-head"><div className="card-titles"><div className="card-eyebrow">{sample?preset.subtitle:t(type==='stamps'?'STAMP CARD':'POINTS CARD')}</div><strong>{cfg.title||name||preset.shop}</strong></div>{preset.id==='neighborhood-coffee'?<CoffeeArt/>:<div className="card-motif"><Motif strokeWidth={1.35}/>{preset.id==='botanical'&&<Leaf/>}{preset.id==='midnight'&&<Sparkle/>}</div>}</div>
+   {type==='stamps'&&target<=12?<div className="stamp-grid" style={{gridTemplateColumns:'repeat('+Math.min(target, Math.ceil(target/2) < 4 ? target : Math.ceil(target/2))+',1fr)'}} aria-label={formatter.format(balance)+' / '+formatter.format(target)+' '+t('Stamps')}>{Array.from({length:target},(_,i)=><span key={i} className={'stamp '+(i<balance?'filled':'')}>{i<balance?<Icon size={19}/>:i+1===target?<Gift size={17}/>:<i>{formatter.format(i+1)}</i>}</span>)}</div>:<div className="point-track"><strong>{formatter.format(balance)} <small>/ {formatter.format(target)} {t(type==='points'?'Points':'Stamps')}</small></strong><progress value={balance} max={target}/></div>}
+   <div className="card-foot"><span>{reward||preset.reward}</span><span>{String(balance).padStart(2,'0')} / {String(target).padStart(2,'0')}</span></div>
+ </div>;
+}
+export function Collection({onUse}:{onUse:(id:string)=>void}){const {t}=useLocale();return <section id="templates" className="collection site-width"><div className="section-heading"><div><div className="kicker"><span/>{t('The card collection')}</div><h2>{t('A card for every counter.')}</h2></div><span className="collection-count">{String(templates.length).padStart(2,'0')} {t('Templates').toUpperCase()}</span></div><div className="template-scroll">{templates.map((p,i)=><button aria-label={t('Use this template')+' · '+p.name} onClick={()=>onUse(p.id)} className={'sample sample-'+p.id} key={p.id}><div className="sample-art"><LoyaltyCard template={p.id} balance={i%5+2} sample/></div><div className="sample-label"><span>{p.name}</span><span>↗</span></div></button>)}</div></section>}
+export function Perks(){const {t}=useLocale();return <div className="perks"><span>{t('Built for')}</span>{[[Coffee,'Coffee shops'],[Croissant,'Bakeries'],[Scissors,'Barbershops'],[ShoppingBag,'Independent retail']].map(([Comp,name])=>{const Icon=Comp as LucideIcon;return <b key={String(name)}><Icon size={20} strokeWidth={1.5}/>{t(String(name))}</b>})}<Waves size={23} className="perks-tail"/></div>}

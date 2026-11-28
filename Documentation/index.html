@@ -13,7 +13,8 @@ header{background:var(--green);color:#fffdf1;border-bottom:4px solid var(--sage)
 <div class="frame"><aside><label for="search">Find a guide</label><input id="search" type="search" placeholder="Search the handbook" autocomplete="off"><p id="nomatch" hidden role="status">No matching guides.</p><nav aria-label="Handbook"><details open><summary>Start here</summary><a href="#installation">Install Tenth</a><a href="#cpanel">cPanel deployment</a><a href="#configuration">Configuration</a></details>
 <details open><summary>Using Tenth</summary><a href="#business_guide">Run a merchant workspace</a><a href="#staff_guide">Work at the counter</a><a href="#user_guide">Use your loyalty wallet</a><a href="#admin_guide">Operate the platform</a></details>
 <details open><summary>Operations</summary><a href="#deployment">Web server, scheduler and workers</a><a href="#backup_restore">Back up and restore</a><a href="#upgrade">Upgrade an existing installation</a><a href="#troubleshooting">Troubleshooting</a></details>
-<details open><summary>Technical reference</summary><a href="#routes">Route and permission design</a><a href="#third_party_notices">Third-party notices</a><a href="#product_license">Product licensing</a></details></nav></aside><main id="reading" tabindex="-1"><article id="installation"><div class="eyebrow">Start here</div><h1 id="installation-install-tenth">Install Tenth</h1>
+<details open><summary>Technical reference</summary><a href="#architecture">Architecture</a><a href="#database">Database and ownership</a><a href="#security">Security assessment</a><a href="#routes">Route and permission design</a><a href="#test_report">Test report · 28 November 2026</a><a href="#visual_qa_report">Visual QA report</a><a href="#release_checklist">Release checklist</a><a href="#known_limitations">Known limitations</a><a href="#changelog">Changelog</a><a href="#third_party_notices">Third-party notices</a><a href="#product_license">Product licensing</a></details>
+<details open><summary>Application</summary><a href="#screens">Screen gallery</a></details></nav></aside><main id="reading" tabindex="-1"><article id="installation"><div class="eyebrow">Start here</div><h1 id="installation-install-tenth">Install Tenth</h1>
 <p>Tenth runs on a PHP web host and a database you control. Use the
 install archive for a host without Composer. Use the source archive to
 maintain the code and rebuild it on a development machine. <strong>Read
@@ -193,6 +194,10 @@ personal data and reset links. Restrict and rotate them.</p>
 Restart persistent queue workers using
 <code>php artisan queue:restart</code>. Keep demo mode on a separate
 hostname and database.</p>
+<p>The scheduler also queues a reminder for active rewards approaching
+their expiry. Deliveries use the queue worker and honor in-app and email
+preferences. A console operator can run
+<code>php artisan tenth:remind</code> to check due rewards.</p>
 </article>
 <article id="business_guide"><div class="eyebrow">Using Tenth</div><h1 id="business_guide-run-a-merchant-workspace">Run a merchant
 workspace</h1>
@@ -240,6 +245,16 @@ share of rewards issued in the selected period and redeemed by its end.
 A zero denominator displays zero. Branch and program performance rank
 award transactions. These measures describe loyalty activity, with no
 revenue attribution implied.</p>
+<h2 id="business_guide-program-announcements">Program announcements</h2>
+<p>Open Business profile to choose a program and queue an announcement.
+The queue worker delivers it to active customers enrolled in that
+program who enabled marketing messages. Demo workspaces do not send
+announcements.</p>
+<p>New owners begin with a guided profile, location, card design and
+launch flow. The business and location are saved on the server. The
+designer preserves unsaved fields during the current browser session.
+Publish the program and open the launch page to retrieve its enrollment
+QR code.</p>
 </article>
 <article id="staff_guide"><div class="eyebrow">Using Tenth</div><h1 id="staff_guide-work-at-the-counter">Work at the counter</h1>
 <p>Accept the invitation sent by your business, set a password and sign
@@ -520,6 +535,83 @@ reproduction steps, expected behavior and redacted error output. Keep
 real customer records, database dumps and credentials out of public
 tickets.</p>
 </article>
+<article id="architecture"><div class="eyebrow">Technical reference</div><h1 id="architecture-architecture">Architecture</h1>
+<p>Laravel 13 serves a same-origin Inertia application. React and
+TypeScript render the public site and the merchant, staff and customer
+portals. Server-rendered Blade handles the setup, account, subscription
+and operator surfaces. Laravel web middleware protects session routes
+with CSRF. The asset build separates the portal and camera decoder from
+initial public navigation.</p>
+<p>Request path</p>
+<pre class="text"><code>Browser → Laravel session and CSRF → role and business authorization
+        → validated domain operation → SQL transaction → ledger and audit
+        → response
+        → notification after commit where applicable</code></pre>
+<p>The database provides final ownership and idempotency facts. Tenant
+membership comes from the authenticated session. Customer operations
+resolve membership ownership from the record. Staff operations use the
+assigned active branch and approved program scope. Manual billing
+records externally received payments with integer amounts. The service
+worker caches an offline information page.</p>
+<p>See <a href="API.md">API</a>, <a href="#database">database
+relationships</a>, and <a href="#security">security</a>.</p>
+</article>
+<article id="database"><div class="eyebrow">Technical reference</div><h1 id="database-database-and-ownership">Database and ownership</h1>
+<pre class="text"><code>businesses ──&lt; branches ──&lt; staff accounts and invitations
+           ├──&lt; programs ──&lt; memberships &gt;── users
+           │                 ├──&lt; earned_rewards ──&lt; reward_tokens
+           │                 └──&lt; loyalty_transactions
+           │                 └──&lt; program_versions (owned by programs)
+           ├──&lt; audit_logs
+           ├──&lt; payments
+           └── subscriptions &gt;── subscription_plans
+users ──&lt; notifications
+users ─── account_factors</code></pre>
+<p>A membership is unique for a user and program. Its balance is updated
+alongside the append-only transaction ledger. The membership keeps the
+enrolled target and reward. Branch eligibility and program availability
+remain operational controls. Token digests are unique, expire and track
+consumption. The ledger's unique tenant-scoped request key and
+fingerprint constrain repeat delivery. Payment references are unique
+within each business.</p>
+<p>Foreign keys constrain the owning records. Customer closure
+anonymizes the account while preserving ledger links. Database dumps may
+contain customer information and must be retained privately. Read the
+migrations for indexes, nullability and framework-owned storage
+tables.</p>
+</article>
+<article id="security"><div class="eyebrow">Technical reference</div><h1 id="security-security-assessment">Security assessment</h1>
+<p>The primary trust boundaries are session identity, business
+membership, branch scope, customer ownership, operator authority, and
+the initial hosting-account setup key.</p>
+<ul>
+<li>Tenant, branch and customer checks execute on the server before
+scoped operations. Administrative changes generate audit events.</li>
+<li>Session authentication regenerates the session at login and after an
+authenticator challenge. Laravel validates CSRF and applies configured
+throttles. Administrator and owner secrets are encrypted at rest.
+Recovery codes are stored as hashes and consumed transactionally.</li>
+<li>The loyalty ledger uses idempotency keys, row locks and unique
+constraints. Reward token digests and expiration remain server-side.
+Redemption locks the corresponding reward before changing it.</li>
+<li>The installer requires a short-lived hosting-account key and an
+empty database. It creates a random application key and closes setup
+after configuration. Deploy with only the public directory under the
+document root.</li>
+<li>Approved platform images are size- and MIME-limited and re-encoded
+as PNG. The service worker avoids storing authenticated pages.
+Production responses apply a Content Security Policy and private cache
+directives.</li>
+</ul>
+<p>Use HTTPS and private configuration and backups. Restrict database
+credentials to the application database. Configure SMTP separately and
+monitor queue health. Hardware camera compatibility and additional
+environment hardening remain deployment acceptance checks.</p>
+<p>See <a
+href="https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html">OWASP
+tenant security</a> and <a
+href="#configuration">configuration</a>.</p>
+</article>
 <article id="routes"><div class="eyebrow">Technical reference</div><h1 id="routes-route-and-permission-design">Route and permission
 design</h1>
 <p>This is the implementation target. Consult the generated Laravel
@@ -557,6 +649,153 @@ configuration in an audited area.</li>
 <li>Only the hosting-account operator can arm the installer. Successful
 setup closes the installer.</li>
 </ul>
+</article>
+<article id="test_report"><div class="eyebrow">Technical reference</div><h1 id="test_report-test-report--28-november-2026">Test report · 28
+November 2026</h1>
+<h2 id="test_report-checks-run">Checks run</h2>
+<ul>
+<li><code>php artisan test --compact</code> on SQLite — 27 passed, 167
+assertions, 0 failed, 0 skipped.</li>
+<li>The same command using a disposable MariaDB 11.4 InnoDB database —
+27 passed, 167 assertions, 0 failed, 0 skipped. The concurrency test
+started independent PHP workers behind a shared barrier.</li>
+<li><code>npm test</code> on Node 24 — 2 passed, 0 failed, 0
+skipped.</li>
+<li><code>npx --no-install playwright test</code> on Chromium, repeated
+with production CSP enabled — 2 passed, 0 failed, 0 skipped. The
+business registration, program publishing, enrollment, manual scanner
+award and redemption paths run through the app. The test accesses the
+customer account and reward token through the browser session API. It
+checks replay rejection separately.</li>
+<li><code>npm run build</code> includes TypeScript checks and compiled
+Vite assets. <code>npm run lint</code>,
+<code>vendor/bin/pint --test</code>,
+<code>composer audit --locked --no-interaction</code> and
+<code>npm audit</code> passed. The package audit tools reported zero
+known advisories.</li>
+<li>Playwright covered Arabic direction, French language switching,
+reduced-motion configuration and marketing viewport overflow. See <a
+href="#visual_qa_report">visual QA</a>.</li>
+</ul>
+<h2 id="test_report-defects-found-during-validation">Defects found
+during validation</h2>
+<p>Added the camera decoder's explicit peer dependency after Vite could
+not build it, and set the frontend build requirement to Node 24. Scoped
+database fixture cleanup to the isolated concurrency business after
+MariaDB runs exposed test pollution. Corrected operator queries that had
+used an Eloquent method on Laravel's query builder.</p>
+<h2 id="test_report-remaining-verification">Remaining verification</h2>
+<p>The checks do not cover commercial cPanel, Apache or Nginx
+infrastructure, SMTP delivery, HTTPS camera hardware, screen-reader
+workflows or complete translated copy. See <a
+href="#known_limitations">known limitations</a>.</p>
+<p>The browser test also completes the owner onboarding forms, verifies
+the persisted category and first location, and checks the launch
+confirmation before customer enrollment.</p>
+</article>
+<article id="visual_qa_report"><div class="eyebrow">Technical reference</div><h1 id="visual_qa_report-visual-qa-report">Visual QA report</h1>
+<p>Headless Chromium captured the running app on 28 November 2026. The
+screenshot set used isolated sample tenants. Desktop captures used 1440
+× 1000 and phone captures used 390 × 844.</p>
+<ul>
+<li>Public hero, dashboard, card designer, rewards, Arabic dark
+dashboard, mobile wallet, mobile scanner and platform console were
+captured. Review the <a href="../Documentation/images">actual
+screenshots</a>.</li>
+<li>The public page passed a horizontal overflow check at 360, 390, 768,
+1024, 1440 and 1920 pixels in reduced-motion mode. Playwright verified
+switching to French and Arabic, including right-to-left document
+direction.</li>
+<li>Desktop inspection confirmed that the hero and local photography
+render, merchant program previews fit beside the editor, and
+ledger-backed charts display populated demo data.</li>
+<li>Phone captures confirm a bottom wallet nav and a visible manual
+scanner form. The keyboard-driven grading of supported workflows and
+real camera access remain open. The Arabic dashboard still includes
+English chart labels and ledger terms.</li>
+<li>Bundle compilation succeeded. Lighthouse, Core Web Vitals, Safari,
+Firefox, screen readers, full keyboard traversal and mid-range device
+motion performance remain unmeasured.</li>
+<li>The installer capture shows the live setup page of an archive
+extracted onto a fresh local directory. The marketplace image set uses
+nine real application captures.</li>
+</ul>
+</article>
+<article id="release_checklist"><div class="eyebrow">Technical reference</div><h1 id="release_checklist-release-checklist">Release checklist</h1>
+<h2 id="release_checklist-preview-evidence">Preview evidence</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="" />Laravel, React and
+TypeScript build with locked dependencies.</label></li>
+<li><label><input type="checkbox" checked="" />Owner registration,
+profile and branch onboarding, active card launch and
+enrollment.</label></li>
+<li><label><input type="checkbox" checked="" />Ledger-backed stamps,
+points, rewards, concurrent redemption, branch scope and tenant
+boundaries.</label></li>
+<li><label><input type="checkbox" checked="" />Manual subscription
+payments, resource allowances and platform access controls.</label></li>
+<li><label><input type="checkbox" checked="" />Demo-generated
+screenshots, offline buyer handbook, deployment guides and buyer
+graphics.</label></li>
+<li><label><input type="checkbox" checked="" />Clean ZIP extraction,
+MariaDB setup and administrator login.</label></li>
+<li><label><input type="checkbox" checked="" />Source and install ZIP
+checksums.</label></li>
+</ul>
+<h2 id="release_checklist-commercial-release-gates">Commercial release
+gates</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Complete the localization and
+accessibility review across every portal.</label></li>
+<li><label><input type="checkbox" />Verify physical QR camera use over
+HTTPS and Chrome, Safari and Firefox across devices.</label></li>
+<li><label><input type="checkbox" />Verify SMTP delivery, queue worker
+operation and web configuration on representative hosting
+accounts.</label></li>
+<li><label><input type="checkbox" />Complete remaining white-label, card
+design and operational controls listed in
+KNOWN_LIMITATIONS.md.</label></li>
+<li><label><input type="checkbox" />Complete release terms, media review
+and brand clearance.</label></li>
+<li><label><input type="checkbox" />Verify seller and product
+eligibility with the sales channel and obtain the intended demo
+URL.</label></li>
+</ul>
+</article>
+<article id="known_limitations"><div class="eyebrow">Technical reference</div><h1 id="known_limitations-known-limitations">Known limitations</h1>
+<p>Tenth is a development preview. The source and installer are designed
+for local evaluation and production-like testing.</p>
+<ul>
+<li><p>French and Arabic cover common React screens. The complete Blade
+administration and account flows, email templates, server errors and
+number formatting still need a localization audit.</p></li>
+<li><p>The application stores program revisions. A merchant-facing
+revision browser, per-award expiry lots and image uploads within the
+loyalty card designer remain pending. Existing memberships retain their
+enrolled target and reward. Balance expiry follows the inactivity
+rule.</p></li>
+<li><p>Full route-by-route assessment on Safari, mobile cameras,
+assistive technology and shared hosting remains pending. Browser
+evidence is recorded in the reports.</p></li>
+<li><p>Platform plan administration uses manual billing and integer
+amounts. No payment processor is integrated.</p></li>
+<li><p>Marketplace approval, seller payout and trademark clearance
+remain outside the verified release evidence. The technical brief's
+release gates are tracked in TASKS.md.</p></li>
+<li><p>SMTP is configured through deployment settings. Public policy
+templates, localization for operational pages and granular marketing
+delivery reporting need additional administration controls.</p></li>
+<li><p>Secure upload controls for merchant card artwork and a recorded
+promotional film remain open. The commercial directory includes an
+actual screenshot set and a timed storyboard.</p></li>
+</ul>
+</article>
+<article id="changelog"><div class="eyebrow">Technical reference</div><h1 id="changelog-changelog">Changelog</h1>
+<h2 id="changelog-010-preview">0.1.0 preview</h2>
+<p>Initial Laravel and React implementation with multi-business loyalty,
+wallet, staff operations, manual subscriptions and a guarded web
+installer. Includes deployment guides, an offline buyer handbook, sample
+tenant data and automated database tests.</p>
 </article>
 <article id="third_party_notices"><div class="eyebrow">Technical reference</div><h1 id="third_party_notices-third-party-notices">Third-party
 notices</h1>
@@ -623,7 +862,8 @@ source redistribution terms on the checkout page. A direct sale needs a
 seller-approved license, refund policy and real support contact.
 Trademark clearance, seller identity verification and a final legal
 review remain the seller's responsibility.</p>
-</article></main></div>
+</article>
+<article id="screens"><div class="eyebrow">Application</div><h1>Screen gallery</h1><figure><a href="images/card-designer.png"><img src="images/card-designer.png" alt="Card designer" loading="lazy"></a><figcaption>Card designer</figcaption></figure><figure><a href="images/customer-wallet.png"><img src="images/customer-wallet.png" alt="Customer wallet" loading="lazy"></a><figcaption>Customer wallet</figcaption></figure><figure><a href="images/home-desktop.png"><img src="images/home-desktop.png" alt="Home desktop" loading="lazy"></a><figcaption>Home desktop</figcaption></figure><figure><a href="images/home-mobile.png"><img src="images/home-mobile.png" alt="Home mobile" loading="lazy"></a><figcaption>Home mobile</figcaption></figure><figure><a href="images/installer.png"><img src="images/installer.png" alt="Installer" loading="lazy"></a><figcaption>Installer</figcaption></figure><figure><a href="images/merchant-arabic-dark.png"><img src="images/merchant-arabic-dark.png" alt="Merchant arabic dark" loading="lazy"></a><figcaption>Merchant arabic dark</figcaption></figure><figure><a href="images/merchant-dashboard.png"><img src="images/merchant-dashboard.png" alt="Merchant dashboard" loading="lazy"></a><figcaption>Merchant dashboard</figcaption></figure><figure><a href="images/operator-console.png"><img src="images/operator-console.png" alt="Operator console" loading="lazy"></a><figcaption>Operator console</figcaption></figure><figure><a href="images/rewards.png"><img src="images/rewards.png" alt="Rewards" loading="lazy"></a><figcaption>Rewards</figcaption></figure><figure><a href="images/staff-scanner.png"><img src="images/staff-scanner.png" alt="Staff scanner" loading="lazy"></a><figcaption>Staff scanner</figcaption></figure></article></main></div>
 <script>
 const articles=[...document.querySelectorAll('article')],links=[...document.querySelectorAll('nav a')],search=document.getElementById('search')
 function show(){const id=decodeURIComponent(location.hash.slice(1));const target=document.getElementById(id);const active=target?.closest('article')||articles[0];for(const article of articles)article.hidden=article!==active;for(const link of links){if(link.hash==='#'+active.id)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}document.title=active.querySelector('h1').textContent+' · Tenth';if(id&&target!==active&&target!==null)target.scrollIntoView();else if(id&&window.innerWidth<=760)active.scrollIntoView();else window.scrollTo(0,0)}

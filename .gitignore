@@ -20,3 +20,5 @@
 /.phpunit.cache/
 /playwright-report/
 /test-results/
+
+__pycache__/

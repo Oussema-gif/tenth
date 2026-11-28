@@ -1421,6 +1421,28 @@
   },
   {
     "ecosystem": "npm",
+    "package": "ajv",
+    "version": "6.15.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz",
+    "notice_sha256": [
+      "e85e131fa4ed25538ff1f4962ced1fb6f68b079bd9164a790597a0f30b8fd030"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "json-schema-traverse",
+    "version": "0.4.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz",
+    "notice_sha256": [
+      "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
     "package": "@eslint/js",
     "version": "9.39.5",
     "declared_license": "MIT",
@@ -2138,7 +2160,9 @@
     "declared_license": "MIT",
     "scope": "development",
     "source": "https://registry.npmjs.org/@tailwindcss/oxide-linux-x64-musl/-/oxide-linux-x64-musl-4.3.5.tgz",
-    "notice_sha256": []
+    "notice_sha256": [
+      "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    ]
   },
   {
     "ecosystem": "npm",
@@ -2432,7 +2456,7 @@
     "package": "@types/react",
     "version": "19.3.3",
     "declared_license": "MIT",
-    "scope": "development",
+    "scope": "runtime",
     "source": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
     "notice_sha256": [
       "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
@@ -2443,7 +2467,7 @@
     "package": "@types/react-dom",
     "version": "19.3.0",
     "declared_license": "MIT",
-    "scope": "development",
+    "scope": "runtime",
     "source": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz",
     "notice_sha256": [
       "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
@@ -2748,6 +2772,17 @@
   },
   {
     "ecosystem": "npm",
+    "package": "@zxing/library",
+    "version": "0.23.0",
+    "declared_license": "Apache-2.0",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/@zxing/library/-/library-0.23.0.tgz",
+    "notice_sha256": [
+      "849b3ff4527ff587eecc78736b5685bbba7a44b071f3b944da914e832292f6c0"
+    ]
+  },
+  {
+    "ecosystem": "npm",
     "package": "@zxing/text-encoding",
     "version": "0.9.0",
     "declared_license": "(Unlicense OR Apache-2.0)",
@@ -2788,17 +2823,6 @@
     "source": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.4.tgz",
     "notice_sha256": [
       "8d8c55319c7729d57be811c747452636688d54f19701ee0752b6b15ad3771d9a"
-    ]
-  },
-  {
-    "ecosystem": "npm",
-    "package": "ajv",
-    "version": "6.15.0",
-    "declared_license": "MIT",
-    "scope": "development",
-    "source": "https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz",
-    "notice_sha256": [
-      "e85e131fa4ed25538ff1f4962ced1fb6f68b079bd9164a790597a0f30b8fd030"
     ]
   },
   {
@@ -3015,7 +3039,7 @@
     "package": "csstype",
     "version": "3.2.4",
     "declared_license": "MIT",
-    "scope": "development",
+    "scope": "runtime",
     "source": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
     "notice_sha256": [
       "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e"
@@ -3332,6 +3356,28 @@
   },
   {
     "ecosystem": "npm",
+    "package": "ajv",
+    "version": "6.15.0",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz",
+    "notice_sha256": [
+      "e85e131fa4ed25538ff1f4962ced1fb6f68b079bd9164a790597a0f30b8fd030"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "json-schema-traverse",
+    "version": "0.4.1",
+    "declared_license": "MIT",
+    "scope": "development",
+    "source": "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz",
+    "notice_sha256": [
+      "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+    ]
+  },
+  {
+    "ecosystem": "npm",
     "package": "espree",
     "version": "10.4.0",
     "declared_license": "BSD-2-Clause",
@@ -3421,7 +3467,7 @@
     "package": "fast-deep-equal",
     "version": "3.1.3",
     "declared_license": "MIT",
-    "scope": "development",
+    "scope": "runtime",
     "source": "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz",
     "notice_sha256": [
       "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
@@ -3766,17 +3812,6 @@
   },
   {
     "ecosystem": "npm",
-    "package": "json-schema-traverse",
-    "version": "0.4.1",
-    "declared_license": "MIT",
-    "scope": "development",
-    "source": "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz",
-    "notice_sha256": [
-      "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
-    ]
-  },
-  {
-    "ecosystem": "npm",
     "package": "json-stable-stringify-without-jsonify",
     "version": "1.0.1",
     "declared_license": "MIT",
@@ -3920,7 +3955,9 @@
     "declared_license": "MPL-2.0",
     "scope": "development",
     "source": "https://registry.npmjs.org/lightningcss-linux-x64-musl/-/lightningcss-linux-x64-musl-1.33.0.tgz",
-    "notice_sha256": []
+    "notice_sha256": [
+      "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e"
+    ]
   },
   {
     "ecosystem": "npm",
@@ -4358,6 +4395,17 @@
   },
   {
     "ecosystem": "npm",
+    "package": "react-is",
+    "version": "19.3.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/react-is/-/react-is-19.3.1.tgz",
+    "notice_sha256": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ]
+  },
+  {
+    "ecosystem": "npm",
     "package": "react-redux",
     "version": "9.3.1",
     "declared_license": "MIT",
@@ -4438,7 +4486,7 @@
     "package": "require-from-string",
     "version": "2.0.2",
     "declared_license": "MIT",
-    "scope": "development",
+    "scope": "runtime",
     "source": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz",
     "notice_sha256": [
       "6ee0feb1f6ef996ff5a68600f8cf98909cf412d39ef3cdceaefd87d636fa1b7f"
@@ -4736,6 +4784,17 @@
     "source": "https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-2.5.0.tgz",
     "notice_sha256": [
       "76c9d5f5ea942054715c026f33f8717c9e24603196a3737b8899afa216bcbdab"
+    ]
+  },
+  {
+    "ecosystem": "npm",
+    "package": "ts-custom-error",
+    "version": "3.3.1",
+    "declared_license": "MIT",
+    "scope": "runtime",
+    "source": "https://registry.npmjs.org/ts-custom-error/-/ts-custom-error-3.3.1.tgz",
+    "notice_sha256": [
+      "659b010fe62ce794cf25e1e36c2d739db17ea10a159f9a46ba2293e1f26d31c7"
     ]
   },
   {

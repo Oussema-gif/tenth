@@ -14,7 +14,7 @@ GROUPS = {
     "Operations": ["Installation/DEPLOYMENT.md", "Installation/BACKUP_RESTORE.md",
                    "Installation/UPGRADE.md", "Installation/TROUBLESHOOTING.md"],
     "Technical reference": ["docs/ARCHITECTURE.md", "docs/DATABASE.md", "docs/SECURITY.md",
-                            "docs/ROUTES.md", "docs/TEST_REPORT.md", "docs/VISUAL_QA_REPORT.md",
+                            "docs/ROUTES.md", "docs/TEST_REPORT.md", "docs/VISUAL_QA_REPORT.md", "docs/RELEASE_CHECKLIST.md",
                             "KNOWN_LIMITATIONS.md", "CHANGELOG.md", "Legal/THIRD_PARTY_NOTICES.md",
                             "Legal/PRODUCT_LICENSE.md"]
 }

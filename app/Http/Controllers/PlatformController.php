@@ -6,6 +6,7 @@ use App\Domain\Tenant;
 use App\Services\Entitlements;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 
@@ -55,7 +56,7 @@ class PlatformController extends Controller
     {
         $u = $request->user();
         abort_unless($u && $u->active && $u->role === 'admin', 403);
-        $business = DB::table('businesses')->where('demo_group', $u->demo_group)->where('id',$id)->firstOrFail();
+        $business = DB::table('businesses')->where('demo_group', $u->demo_group)->where('id', $id)->firstOrFail();
         Tenant::audit($id, $u->id, 'platform.business.view');
 
         return view('operations.subscription', [
@@ -149,28 +150,32 @@ class PlatformController extends Controller
         $data = $request->validate(['app_name' => 'required|string|max:75', 'contact_email' => 'nullable|email|max:254',
             'footer_text' => 'nullable|string|max:180', 'default_language' => ['required', Rule::in(['en', 'fr', 'ar'])],
             'default_currency' => 'required|string|regex:/^[A-Z]{3}$/', 'support_info' => 'nullable|string|max:500']);
-        $request->validate(['logo'=>'nullable|file|mimes:png,jpg,jpeg,webp|max:1024|dimensions:max_width=1600,max_height=1600','favicon'=>'nullable|file|mimes:png|max:256|dimensions:max_width=512,max_height=512']);
-        foreach (['logo','favicon'] as $field) {
-            if (!$request->hasFile($field)) { continue; }
-            abort_unless(function_exists('imagecreatefromstring'),422,'Install the PHP GD extension to upload a brand image.');
+        $request->validate(['logo' => 'nullable|file|mimes:png,jpg,jpeg,webp|max:1024|dimensions:max_width=1600,max_height=1600', 'favicon' => 'nullable|file|mimes:png|max:256|dimensions:max_width=512,max_height=512']);
+        foreach (['logo', 'favicon'] as $field) {
+            if (! $request->hasFile($field)) {
+                continue;
+            }
+            abort_unless(function_exists('imagecreatefromstring'), 422, 'Install the PHP GD extension to upload a brand image.');
             $image = imagecreatefromstring(file_get_contents($request->file($field)->getRealPath()));
-            abort_unless($image !== false,422,'Could not read this image.');
-            imagesavealpha($image,true);
-            ob_start(); imagepng($image); $png=ob_get_clean();
-            $file=hash('sha256',$png).'.png';
-            abort_unless(\Illuminate\Support\Facades\Storage::disk('local')->put('branding/'.$file,$png),500);
-            $data[$field.'_url']='/branding/'.$file;
+            abort_unless($image !== false, 422, 'Could not read this image.');
+            imagesavealpha($image, true);
+            ob_start();
+            imagepng($image);
+            $png = ob_get_clean();
+            $file = hash('sha256', $png).'.png';
+            abort_unless(Storage::disk('local')->put('branding/'.$file, $png), 500);
+            $data[$field.'_url'] = '/branding/'.$file;
         }
         foreach (['subscriptions_enabled', 'maintenance'] as $key) {
             $data[$key] = $request->boolean($key) ? '1' : '0';
         }
         DB::transaction(function () use ($data, $actor) {
             foreach ($data as $key => $value) {
-                DB::table('platform_settings')->updateOrInsert(['key' => $key],['value' => (string) $value]);
+                DB::table('platform_settings')->updateOrInsert(['key' => $key], ['value' => (string) $value]);
             }
-            Tenant::audit(null,$actor,'platform.settings.saved',['fields' => array_keys($data)]);
+            Tenant::audit(null, $actor, 'platform.settings.saved', ['fields' => array_keys($data)]);
         });
 
-        return back()->with('status',__('Settings saved.'));
+        return back()->with('status', __('Settings saved.'));
     }
 }

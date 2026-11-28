@@ -18,7 +18,7 @@ class Entitlements
         $id = DB::table('subscriptions')->where('business_id', $businessId)->value('plan_id');
         $q = DB::table('subscription_plans');
 
-        return $id === null ? $q->where('slug', 'free')->firstOrFail() : $q->where('id',$id)->firstOrFail();
+        return $id === null ? $q->where('slug', 'free')->firstOrFail() : $q->where('id', $id)->firstOrFail();
     }
 
     public static function usage(int $businessId): array

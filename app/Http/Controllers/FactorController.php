@@ -89,8 +89,8 @@ class FactorController
         $r->validate(['current_password' => 'required|current_password']);
         DB::table('account_factors')->where('user_id', $u->id)->delete();
         $r->session()->forget('factor_user');
-        Tenant::audit($u->business_id,$u->id,'security.factor.disabled');
+        Tenant::audit($u->business_id, $u->id, 'security.factor.disabled');
 
-        return back()->with('status','Authenticator removed.');
+        return back()->with('status', 'Authenticator removed.');
     }
 }

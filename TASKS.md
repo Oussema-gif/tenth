@@ -17,3 +17,10 @@ Check a box only after reviewing the implementation and recording the correspond
 - [ ] Complete security, privacy, performance and dependency review.
 - [ ] Verify demo isolation, buyer documentation, support terms and promotional assets.
 - [ ] Verify marketplace requirements, licensing inventory, ZIP and checksum.
+
+## Verified preview checkpoints
+
+- [x] Run backend tests on SQLite and the independent multi-process race scenario.
+- [x] Build production assets and run frontend lint and component tests.
+- [x] Capture live desktop and phone screens, including the Arabic dark dashboard.
+- [x] Package source and install preview archives and verify setup from a clean extraction.

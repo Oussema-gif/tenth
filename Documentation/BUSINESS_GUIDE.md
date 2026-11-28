@@ -19,3 +19,9 @@ In Rewards, filter by state to investigate an issued, spent, expired or voided r
 Overview and Analytics use the selected date window. Total customers counts distinct enrolled people in applicable programs. New customers first enrolled during the period. Active customers had at least one stamp or points award in the period. A visit is an award transaction, and a returning customer had at least two such transactions. The returning rate divides returning by active customers.
 
 Stamps and points sum the respective earning events. Issuance and redemption counts use event timestamps. Redemption rate measures the share of rewards issued in the selected period and redeemed by its end. A zero denominator displays zero. Branch and program performance rank award transactions. These measures describe loyalty activity, with no revenue attribution implied.
+
+## Program announcements
+
+Open Business profile to choose a program and queue an announcement. The queue worker delivers it to active customers enrolled in that program who enabled marketing messages. Demo workspaces do not send announcements.
+
+New owners begin with a guided profile, location, card design and launch flow. The business and location are saved on the server. The designer preserves unsaved fields during the current browser session. Publish the program and open the launch page to retrieve its enrollment QR code.

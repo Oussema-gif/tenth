@@ -20,7 +20,7 @@ class PlatformPreferences
         }
         $settings = Entitlements::settings();
         app()->setLocale($request->user()?->preferences['language'] ?? $settings['default_language'] ?? 'en');
-        config(['tenth.favicon'=>$settings['favicon_url']??'/favicon.svg','app.name' => $settings['app_name'] ?? config('app.name')]);
+        config(['tenth.favicon' => $settings['favicon_url'] ?? '/favicon.svg', 'app.name' => $settings['app_name'] ?? config('app.name')]);
         if (($settings['maintenance'] ?? '0') === '1' && $request->user()?->role !== 'admin' && ! $request->is('login', 'api/login', 'api/logout', 'forgot-password', 'reset-password*')) {
             abort(503, 'The platform is undergoing maintenance.');
         }

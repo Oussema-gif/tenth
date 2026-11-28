@@ -28,7 +28,7 @@ def ignored(folder, names):
     path = Path(folder)
     if path == ROOT / 'bootstrap/cache':
         return [name for name in names if name != '.gitignore']
-    return [n for n in names if n in {'.DS_Store', '__pycache__', 'node_modules', '.git', 'hot'}
+    return [n for n in names if n in {'.DS_Store', '__pycache__', 'node_modules', '.git', 'hot', 'ARCHIVE_SMOKE.md'}
             or (path == ROOT / 'public' and n == 'storage') or (path / n).is_symlink()
             or n.endswith(('.map', '.log', '.sqlite', '.pyc', '.webm', '.zip'))]
 

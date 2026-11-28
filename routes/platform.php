@@ -7,6 +7,7 @@ use App\Http\Controllers\SessionController;
 use App\Http\Controllers\ShopController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Storage;
 
 Route::middleware(['auth', 'throttle:120,1'])->group(function () {
     Route::get('/admin/business/{id}', [PlatformController::class, 'detail'])->whereNumber('id');
@@ -23,6 +24,7 @@ Route::middleware(['auth', 'throttle:120,1'])->group(function () {
     Route::post('/team/{id}', [ShopController::class, 'staff'])->whereNumber('id');
     Route::post('/locations/{id}', [ShopController::class, 'branch'])->whereNumber('id');
     Route::post('/settings', [ShopController::class, 'save']);
+    Route::post('/settings/announce', [ShopController::class, 'announce'])->middleware('throttle:3,1');
     Route::get('/account', [AccountController::class, 'profile']);
     Route::post('/account', [AccountController::class, 'save']);
     Route::post('/account/password', [AccountController::class, 'password']);
@@ -55,8 +57,9 @@ Route::post('/account/logout', function (Request $request) {
     return redirect('/');
 })->middleware('auth');
 
-Route::get('/branding/{file}',function(string $file) {
-    $disk=\Illuminate\Support\Facades\Storage::disk('local');
-    abort_unless($disk->exists('branding/'.$file),404);
-    return response()->file($disk->path('branding/'.$file),['Content-Type'=>'image/png','X-Content-Type-Options'=>'nosniff']);
-})->where('file','[a-f0-9]{64}\.png');
+Route::get('/branding/{file}', function (string $file) {
+    $disk = Storage::disk('local');
+    abort_unless($disk->exists('branding/'.$file), 404);
+
+    return response()->file($disk->path('branding/'.$file), ['Content-Type' => 'image/png', 'X-Content-Type-Options' => 'nosniff']);
+})->where('file', '[a-f0-9]{64}\.png');

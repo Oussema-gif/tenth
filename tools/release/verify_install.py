@@ -42,7 +42,7 @@ def fixture(container):
         sql(f"DROP DATABASE {name}; DROP USER '{name}'@'%';")
 
 
-def smoke(app, database, db_pass, db_port):
+def smoke(app, database, db_pass, db_port, screenshot=None):
     # php -S needs a router for application paths and open access to the two real PHP entry points.
     router = app.parent / 'router.php'
     router.write_text("""<?php
@@ -73,6 +73,9 @@ require __DIR__.'/Application/public/index.php';
                 raise RuntimeError('Isolated web server did not start.')
             key = subprocess.check_output(['php', 'tools/enable-installer.php'], cwd=app, text=True).strip().splitlines()[-1]
             form = read('/install/')
+            if screenshot:
+                script = Path(__file__).resolve().parents[1] / 'capture-install.mjs'
+                subprocess.run(['node', str(script), base + '/install/', str(screenshot.resolve())], check=True)
             token = re.search(r'name="csrf" value="([^"]+)"', form)[1]
             data = dict(csrf=token, setup_key=key, url=base, host='127.0.0.1', port=db_port,
                         database=database, username=database, db_password=db_pass,
@@ -114,6 +117,7 @@ def main():
     parser.add_argument('zip', type=Path)
     parser.add_argument('--mariadb-container', required=True)
     parser.add_argument('--report', type=Path)
+    parser.add_argument('--screenshot', type=Path)
     args = parser.parse_args()
     count = inspect(args.zip)
     with tempfile.TemporaryDirectory(prefix='tenth-clean-install-') as directory:
@@ -123,7 +127,7 @@ def main():
         if (app / '.env').exists():
             raise RuntimeError('Archive contains a configured environment.')
         with fixture(args.mariadb_container) as (name, password, port, version):
-            smoke(app, name, password, port)
+            smoke(app, name, password, port, args.screenshot)
     with args.zip.open('rb') as stream:
         sha = hashlib.file_digest(stream, 'sha256').hexdigest()
     php = subprocess.check_output(['php', '-r', 'echo PHP_VERSION;'], text=True)
