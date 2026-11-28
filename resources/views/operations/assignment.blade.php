@@ -1,0 +1,2 @@
+<label>Branch<select required name="branch_id">@foreach($branches->where('active',true) as $branch)<option value="{{ $branch->id }}" @selected(($member->branch_id??null)===$branch->id)>{{ $branch->name }}</option>@endforeach</select></label>
+<label>Role<select name="role">@foreach(['staff','manager'] as $role)<option @selected(($member->role??null)===$role)>{{ $role }}</option>@endforeach</select></label>

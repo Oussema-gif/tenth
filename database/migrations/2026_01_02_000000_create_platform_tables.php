@@ -5,7 +5,8 @@ use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 
-return new class extends Migration {
+return new class extends Migration
+{
     public function up(): void
     {
         Schema::create('subscription_plans', function (Blueprint $t) {
@@ -21,11 +22,11 @@ return new class extends Migration {
             $t->boolean('active')->default(true);
             $t->timestamps();
         });
-        foreach ([['Free',50,1,1,0,0],['Starter',1000,5,2,1900,19000],['Pro',null,null,null,4900,49000]] as [$name,$customers,$programs,$branches,$monthly,$annual]) {
+        foreach ([['Free', 50, 1, 1, 0, 0], ['Starter', 1000, 5, 2, 1900, 19000], ['Pro', null, null, null, 4900, 49000]] as [$name,$customers,$programs,$branches,$monthly,$annual]) {
             DB::table('subscription_plans')->insert([
-                'slug'=>strtolower($name),'name'=>$name,'customer_limit'=>$customers,'program_limit'=>$programs,
-                'branch_limit'=>$branches,'monthly_price'=>$monthly,'annual_price'=>$annual,
-                'created_at'=>now(),'updated_at'=>now(),
+                'slug' => strtolower($name), 'name' => $name, 'customer_limit' => $customers, 'program_limit' => $programs,
+                'branch_limit' => $branches, 'monthly_price' => $monthly, 'annual_price' => $annual,
+                'created_at' => now(), 'updated_at' => now(),
             ]);
         }
         Schema::create('subscriptions', function (Blueprint $t) {
@@ -44,19 +45,20 @@ return new class extends Migration {
             $t->foreignId('user_id')->constrained();
             $t->unsignedBigInteger('amount_minor');
             $t->char('currency', 3);
-            $t->string('reference',100);
+            $t->string('reference', 100);
             $t->date('received_on');
             $t->timestamp('created_at');
-            $t->unique(['business_id','reference']);
+            $t->unique(['business_id', 'reference']);
         });
         Schema::create('platform_settings', function (Blueprint $t) {
             $t->string('key')->primary();
             $t->text('value');
         });
     }
+
     public function down(): void
     {
-        foreach (['platform_settings','payments','subscriptions','subscription_plans'] as $table) {
+        foreach (['platform_settings', 'payments', 'subscriptions', 'subscription_plans'] as $table) {
             Schema::dropIfExists($table);
         }
     }

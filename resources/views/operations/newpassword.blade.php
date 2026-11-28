@@ -1,0 +1,1 @@
+<label>New password (12 characters minimum)<input required name="password" type="password" minlength="12" maxlength="72" autocomplete="new-password"></label><label>Confirm new password<input required name="password_confirmation" type="password" autocomplete="new-password"></label>
