@@ -149,6 +149,18 @@ class PlatformController extends Controller
         $data = $request->validate(['app_name' => 'required|string|max:75', 'contact_email' => 'nullable|email|max:254',
             'footer_text' => 'nullable|string|max:180', 'default_language' => ['required', Rule::in(['en', 'fr', 'ar'])],
             'default_currency' => 'required|string|regex:/^[A-Z]{3}$/', 'support_info' => 'nullable|string|max:500']);
+        $request->validate(['logo'=>'nullable|file|mimes:png,jpg,jpeg,webp|max:1024|dimensions:max_width=1600,max_height=1600','favicon'=>'nullable|file|mimes:png|max:256|dimensions:max_width=512,max_height=512']);
+        foreach (['logo','favicon'] as $field) {
+            if (!$request->hasFile($field)) { continue; }
+            abort_unless(function_exists('imagecreatefromstring'),422,'Install the PHP GD extension to upload a brand image.');
+            $image = imagecreatefromstring(file_get_contents($request->file($field)->getRealPath()));
+            abort_unless($image !== false,422,'Could not read this image.');
+            imagesavealpha($image,true);
+            ob_start(); imagepng($image); $png=ob_get_clean();
+            $file=hash('sha256',$png).'.png';
+            abort_unless(\Illuminate\Support\Facades\Storage::disk('local')->put('branding/'.$file,$png),500);
+            $data[$field.'_url']='/branding/'.$file;
+        }
         foreach (['subscriptions_enabled', 'maintenance'] as $key) {
             $data[$key] = $request->boolean($key) ? '1' : '0';
         }

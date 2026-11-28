@@ -46,7 +46,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
             if (field('action')!=='install') { throw new DomainException('Choose a supported setup action.'); }
             $values = ['APP_NAME'=>'Tenth','APP_ENV'=>'production','APP_DEBUG'=>'false','APP_KEY'=>'base64:'.base64_encode(random_bytes(32)),'APP_URL'=>$url,
                 'DB_CONNECTION'=>'mysql','DB_HOST'=>$host,'DB_PORT'=>(string)$port,'DB_DATABASE'=>$db,'DB_USERNAME'=>field('username'),'DB_PASSWORD'=>field('db_password'),
-                'SESSION_DRIVER'=>'database','SESSION_SECURE_COOKIE'=>str_starts_with($url,'https://')?'true':'false','QUEUE_CONNECTION'=>'database','CACHE_STORE'=>'database','MAIL_MAILER'=>'log','LOG_LEVEL'=>'warning'];
+                'SESSION_DRIVER'=>'database','SESSION_SECURE_COOKIE'=>str_starts_with($url,'https://')?'true':'false','QUEUE_CONNECTION'=>'database','CACHE_STORE'=>'database','MAIL_MAILER'=>'log','LOG_LEVEL'=>'warning','TENTH_DEMO'=>field('demo')==='1'?'true':'false'];
             $env='';
             foreach ($values as $k=>$v) {
                 if (preg_match('/[\x00-\x1f]/',$v)) { throw new DomainException('Configuration values must use a single line.'); }
@@ -80,4 +80,4 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
 <form method="post"><input type="hidden" name="csrf" value="<?=$_SESSION['csrf']?>"><?php
 foreach (['setup_key'=>['Setup key','password',''],'url'=>['Application URL','url',''],'host'=>['Database host','text','localhost'],'port'=>['Database port','number','3306'],'database'=>['Database name','text',''],'username'=>['Database username','text',''],'db_password'=>['Database password','password',''],'name'=>['Operator name','text',''],'email'=>['Operator email','email',''],'password'=>['Operator password','password','']] as $k=>[$label,$type,$default]): ?>
 <label><?= $label ?><input name="<?=$k?>" type="<?=$type?>" <?= $k==='db_password'?'':'required' ?> value="<?=htmlspecialchars($type==='password'?'':($_POST[$k]??$default),ENT_QUOTES)?>"></label>
-<?php endforeach ?><button name="action" value="test">Test connection</button> <button name="action" value="install">Install Tenth</button></form><?php endif ?></main></html>
+<?php endforeach ?><label><span><input type="checkbox" name="demo" value="1"> Enable isolated visitor demo workspaces on this installation</span></label><button name="action" value="test">Test connection</button> <button name="action" value="install">Install Tenth</button></form><?php endif ?></main></html>

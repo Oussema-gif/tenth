@@ -1,8 +1,11 @@
 <?php
 
 use App\Http\Controllers\AccountController;
+use App\Http\Controllers\FactorController;
 use App\Http\Controllers\PlatformController;
+use App\Http\Controllers\SessionController;
 use App\Http\Controllers\ShopController;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
 Route::middleware(['auth', 'throttle:120,1'])->group(function () {
@@ -34,5 +37,26 @@ Route::middleware(['guest', 'throttle:10,1'])->group(function () {
     Route::get('/reset-password/{token}', [AccountController::class, 'resetForm'])->name('password.reset');
     Route::post('/reset-password', [AccountController::class, 'reset']);
     Route::get('/invitation/{token}', [ShopController::class, 'acceptForm']);
-    Route::post('/invitation/{token}',[ShopController::class, 'accept']);
+    Route::post('/invitation/{token}', [ShopController::class, 'accept']);
 });
+
+Route::middleware(['auth', 'throttle:8,1'])->prefix('two-factor')->controller(FactorController::class)->group(function () {
+    Route::get('/', 'show');
+    Route::post('/begin', 'begin');
+    Route::post('/confirm', 'confirm');
+    Route::post('/disable', 'disable');
+    Route::get('/challenge', 'show');
+    Route::post('/challenge', 'challenge');
+});
+
+Route::post('/account/logout', function (Request $request) {
+    app(SessionController::class)->logout($request);
+
+    return redirect('/');
+})->middleware('auth');
+
+Route::get('/branding/{file}',function(string $file) {
+    $disk=\Illuminate\Support\Facades\Storage::disk('local');
+    abort_unless($disk->exists('branding/'.$file),404);
+    return response()->file($disk->path('branding/'.$file),['Content-Type'=>'image/png','X-Content-Type-Options'=>'nosniff']);
+})->where('file','[a-f0-9]{64}\.png');
