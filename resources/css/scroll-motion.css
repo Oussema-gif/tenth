@@ -1,23 +1,5 @@
 @media (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: view()) {
-        .hero-photo > img {
-            animation: cafe-parallax linear both;
-            animation-timeline: scroll(root block);
-            animation-range: 0px 620px;
-        }
-
-        .hero-photo .card-underlay {
-            animation: card-separate linear both;
-            animation-timeline: scroll(root block);
-            animation-range: 0px 480px;
-        }
-
-        .hero-photo .hero-card {
-            animation: card-drift linear both;
-            animation-timeline: scroll(root block);
-            animation-range: 0px 480px;
-        }
-
         .collection {
             view-timeline: --collection block;
         }
@@ -61,21 +43,6 @@
             animation: none;
         }
     }
-}
-
-@keyframes cafe-parallax {
-    from { transform: scale(1); }
-    to { transform: translateY(5%) scale(1.17); }
-}
-
-@keyframes card-separate {
-    from { transform: rotate(3deg); }
-    to { transform: translate(7%, 9%) rotate(11deg); }
-}
-
-@keyframes card-drift {
-    from { translate: 0 0; }
-    to { translate: -3% -12%; }
 }
 
 @keyframes paper-reveal {

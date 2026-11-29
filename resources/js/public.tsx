@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react';
 import {ArrowRight,ArrowUpRight,Check,ChevronDown,CirclePlay,Gift,Layers,MapPin,QrCode,Smile,Stamp,Store,Ticket,Wallet,Scissors,Croissant,Coffee} from 'lucide-react';
-import {motion,useReducedMotion} from 'motion/react';
+import {motion,useReducedMotion,useScroll,useSpring,useTransform} from 'motion/react';
 import {Collection,LoyaltyCard,Perks,getTemplate} from './cards';
 import {api,home,safeNext,type Props,type Role,type User,type Program} from './types';
 import {Feedback,Footer,Header,Kicker,LinkButton,Modal,Submit,useAction,useLocale,values} from './ui';
@@ -16,8 +16,43 @@ const faq=[
   ['Does scanning the enrollment code give a stamp?','Joining creates a membership with zero balance. Authorized staff award stamps and points separately.'],
   ['What if the camera is unavailable?','Staff can enter the customer’s code manually to look up a card or enter a reward token to redeem it.'],
 ];
-export function PublicSite(props:Props){const [count,setCount]=useState(6);const [template,setTemplate]=useState('');const {t}=useLocale();const reduce=useReducedMotion();const path=window.location.pathname;const hero=path==='/';
- return <><Header {...props}/><main id="content">{hero?<><section className="hero site-width"><div className="hero-copy"><Kicker>{t('Digital loyalty cards')}</Kicker><h1>{t('Every visit')}<br/><em>{t('counts.')}</em></h1><p>{t('Turn first-time customers into familiar faces with digital stamp cards and rewards made for your business.')}</p><div className="hero-buttons"><LinkButton href={props.user?home(props.user.role):'/register'}>{t('Create your first card')}</LinkButton><a className="demo-link" href={props.demo?'/demo':'#walkthrough'}><CirclePlay size={19}/>{t(props.demo?'Explore the demo':'See how it works')}</a></div></div><figure className="hero-figure"><div className="hero-photo"><img src="/brand/cafe-table.webp" alt={t('A cappuccino on a sage café table')} fetchPriority="high"/><div className="card-underlay"/><motion.div className="hero-card" initial={reduce?false:{opacity:0,y:12,rotate:-4}} animate={{opacity:1,y:0,rotate:-8}} transition={{duration:.45}}><LoyaltyCard balance={count} sample/></motion.div><button className="stamp-try" onClick={()=>setCount(count===10?0:count+1)}><Stamp size={16}/>{t(count===10?'Start again':'Try a stamp')}<span>↗</span></button></div><figcaption><span><i/>{t('Interactive preview')}</span><span aria-live="polite">{count===10?t('Reward unlocked'):count+' / 10 '+t('Stamps').toLowerCase()}</span></figcaption></figure></section><div className="perks-line"><div className="site-width"><Perks/></div></div><Collection onUse={setTemplate}/><Walkthrough/><div className="site-width lower-cta"><h2>{t('Make room for regulars.')}</h2><LinkButton href="/register">{t('Create your first card')}</LinkButton></div></>:<InfoPage path={path} props={props}/>}</main><Footer platform={props.platform}/><Modal open={!!template} onClose={()=>setTemplate('')} title={getTemplate(template).name}><LoyaltyCard template={template} balance={4} sample/><a className="btn top-gap" href={props.user?'/programs/new?template='+template:'/register?template='+template}>{t('Use this template')}<ArrowUpRight size={16}/></a></Modal></>;
+function HeroArtwork() {
+  const {t} = useLocale();
+  const [count, setCount] = useState(6);
+  const reduce = useReducedMotion();
+  const {scrollY} = useScroll();
+  const drift = useSpring(scrollY, {stiffness: 125, damping: 27, restDelta: .2});
+  const photoY = useTransform(drift, [0, 620], ['0%', '4%']);
+  const photoScale = useTransform(drift, [0, 620], [1, 1.13]);
+  const underlayX = useTransform(drift, [0, 540], ['0%', '6%']);
+  const underlayY = useTransform(drift, [0, 540], ['0%', '8%']);
+  const underlayAngle = useTransform(drift, [0, 540], [3, 9]);
+  const cardDrift = useTransform(drift, [0, 540], ['0 0', '-2% -9%']);
+
+  return <figure className="hero-figure">
+    <div className="hero-photo">
+      <motion.img src="/brand/cafe-table.webp" alt={t('A cappuccino on a sage café table')} fetchPriority="high"
+        style={reduce ? undefined : {y: photoY, scale: photoScale}}/>
+      <motion.div className="card-underlay"
+        style={reduce ? undefined : {x: underlayX, y: underlayY, rotate: underlayAngle}}/>
+      <motion.div className="hero-card" initial={reduce ? false : {opacity: 0, y: 12, rotate: -4}}
+        animate={{opacity: 1, y: 0, rotate: -8}} transition={{duration: .45}}
+        style={reduce ? undefined : {translate: cardDrift}}>
+        <LoyaltyCard balance={count} sample/>
+      </motion.div>
+      <button className="stamp-try" onClick={() => setCount(count === 10 ? 0 : count + 1)}>
+        <Stamp size={16}/>{t(count === 10 ? 'Start again' : 'Try a stamp')}<span>↗</span>
+      </button>
+    </div>
+    <figcaption>
+      <span><i/>{t('Interactive preview')}</span>
+      <span aria-live="polite">{count === 10 ? t('Reward unlocked') : count + ' / 10 ' + t('Stamps').toLowerCase()}</span>
+    </figcaption>
+  </figure>;
+}
+
+export function PublicSite(props:Props){const [template,setTemplate]=useState('');const {t}=useLocale();const path=window.location.pathname;const hero=path==='/';
+ return <><Header {...props}/><main id="content">{hero?<><section className="hero site-width"><div className="hero-copy"><Kicker>{t('Digital loyalty cards')}</Kicker><h1>{t('Every visit')}<br/><em>{t('counts.')}</em></h1><p>{t('Turn first-time customers into familiar faces with digital stamp cards and rewards made for your business.')}</p><div className="hero-buttons"><LinkButton href={props.user?home(props.user.role):'/register'}>{t('Create your first card')}</LinkButton><a className="demo-link" href={props.demo?'/demo':'#walkthrough'}><CirclePlay size={19}/>{t(props.demo?'Explore the demo':'See how it works')}</a></div></div><HeroArtwork/></section><div className="perks-line"><div className="site-width"><Perks/></div></div><Collection onUse={setTemplate}/><Walkthrough/><div className="site-width lower-cta"><h2>{t('Make room for regulars.')}</h2><LinkButton href="/register">{t('Create your first card')}</LinkButton></div></>:<InfoPage path={path} props={props}/>}</main><Footer platform={props.platform}/><Modal open={!!template} onClose={()=>setTemplate('')} title={getTemplate(template).name}><LoyaltyCard template={template} balance={4} sample/><a className="btn top-gap" href={props.user?'/programs/new?template='+template:'/register?template='+template}>{t('Use this template')}<ArrowUpRight size={16}/></a></Modal></>;
 }
 function Walkthrough(){const [step,setStep]=useState(0);const {t}=useLocale();const Icon=[Layers,QrCode,Gift][step];return <section className="walkthrough" id="walkthrough"><div className="site-width walk-grid"><div><Kicker>{t('How it works')}</Kicker><h2>{t('From first visit to favorite place.')}</h2><div className="step-tabs">{about.map(([name],i)=><button key={name} onClick={()=>setStep(i)} aria-expanded={i===step} className={i===step?'selected':''}><span>0{i+1}</span>{t(name)}<ArrowRight size={17}/></button>)}</div></div><article className="walk-slide" key={step}><Icon size={45} strokeWidth={1.2}/><h3>{t(about[step][0])}</h3><p>{t(about[step][1])}</p></article></div></section>}
 function InfoPage({path,props}:{path:string;props:Props}){const {t}=useLocale();const pages:Record<string,[string,string]>={'/features':['Features','Everything at the counter.'],'/how-it-works':['How it works','Three steps to loyalty.'],'/pricing':['Pricing','Choose your plan.'],'/use-cases':['For independent businesses','Made for your counter.'],'/faq':['FAQ','Good questions.'],'/contact':['Contact','Get in touch.'],'/privacy':['Privacy','Privacy notice'],'/terms':['Terms','Terms of service']};const info=pages[path]||['404','Page not found.'];return <><section className="site-width info-title"><Kicker>{t(info[0])}</Kicker><h1>{t(info[1])}</h1></section>{path==='/how-it-works'?<Walkthrough/>:<section className="site-width info-body">{path==='/faq'?faq.map(([q,a])=><details key={q}><summary>{t(q)}<ChevronDown size={17}/></summary><p>{t(a)}</p></details>):path==='/features'?<div className="feature-list">{[[Ticket,'Branded loyalty cards','Build a card that feels at home on your counter.'],[Stamp,'Stamps and points','Set a target and choose the reward for your regulars.'],[Wallet,'Customer wallet','Your customers can find their cards, balances and rewards in one place.'],[QrCode,'Staff scanner','Identify a customer, confirm an award and redeem earned rewards.']].map(([I,title,desc])=>{const Icon=I as typeof Ticket;return <article key={String(title)}><Icon/><h3>{t(String(title))}</h3><p>{t(String(desc))}</p></article>})}</div>:path==='/use-cases'?<div className="feature-list">{[[Coffee,'Coffee shops','Offer a drink after a set number of visits.'],[Croissant,'Bakeries','Celebrate repeat morning orders with a fresh pastry.'],[Scissors,'Barbershops','Reward returning clients with a complimentary service.'],[Store,'Independent retail','Let shoppers earn points toward a store reward.']].map(([I,n,d])=>{const Icon=I as typeof Coffee;return <article key={String(n)}><Icon/><h3>{t(String(n))}</h3><p>{t(String(d))}</p></article>})}</div>:path==='/pricing'?<Pricing/>:path==='/contact'?<><p>{t('For questions about this loyalty service, contact the platform operator.')}</p>{props.platform?.contact_email?<a className="btn" href={'mailto:'+props.platform.contact_email}>{props.platform.contact_email}</a>:<p>{t('For a question about a particular card or reward, contact the business that issued it.')}</p>}</>:path==='/privacy'?<div className="prose"><p>{t('This service stores the account details you provide, the cards you enroll in and a record of loyalty transactions. Each participating business can see its own memberships and their activity.')}</p><p>{t('Use your account settings to update your preferences, export account data or request account deletion. Contact the operator for questions about storage, retention and your rights.')}</p><a href="/contact">{t('Contact')}</a></div>:path==='/terms'?<div className="prose"><p>{t('A loyalty card records participation in the issuing business’s program. The business sets its earning rules, reward thresholds and availability. Keep your login, card codes and redemption tokens private.')}</p><p>{t('Contact the issuing business about a disputed transaction or reward. The platform operator handles account and service questions.')}</p><a href="/contact">{t('Contact')}</a></div>:<LinkButton href="/">{t('Back')}</LinkButton>}</section>}</>}

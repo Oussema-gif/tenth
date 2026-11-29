@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Middleware\ActiveSession;
+use App\Http\Middleware\DemoOnly;
 use App\Http\Middleware\PlatformPreferences;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -14,8 +15,12 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        $middleware->web(append: [ActiveSession::class, PlatformPreferences::class]);
+        $middleware->web(append: [ActiveSession::class, PlatformPreferences::class, DemoOnly::class]);
         $middleware->redirectGuestsTo('/login');
+
+        if (getenv('RENDER') === 'true') {
+            $middleware->trustProxies(at: '*', headers: Request::HEADER_X_FORWARDED_FOR | Request::HEADER_X_FORWARDED_PROTO);
+        }
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

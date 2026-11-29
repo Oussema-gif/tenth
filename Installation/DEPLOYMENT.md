@@ -19,3 +19,16 @@ Use a supervised `php artisan queue:work database --sleep=3 --tries=3 --timeout=
 ```
 
 Check `php artisan queue:failed` when mail or deferred work is delayed. Inspect the failure and fix its cause before retrying an individual job. PHP's development server serves local validation only. The package does not require Redis, Docker or a persistent Node process. [Laravel queues](https://laravel.com/docs/13.x/queues)
+
+## Temporary public review demo on Render
+
+Create a **Web Service** using the repository and choose the **Docker** runtime and **Free** instance. Keep the Dockerfile path at `./Dockerfile`, leave Root Directory blank, and use `/up` for the health check. The container uses the host-provided app URL, generates an application key at startup, and migrates a local SQLite database. It exposes sample roles at `/demo` and blocks regular account creation and login.
+
+Use the service's public HTTPS URL followed by `/demo`. Free services can sleep and restart, and the SQLite file is disposable. Keep this setup for sample data only. The separate buyer ZIP has the regular installation workflow.
+
+For a local container check over HTTP:
+
+```sh
+docker build -t tenth-review-demo .
+docker run --rm -p 127.0.0.1:8767:10000 -e SESSION_SECURE_COOKIE=false tenth-review-demo
+```
